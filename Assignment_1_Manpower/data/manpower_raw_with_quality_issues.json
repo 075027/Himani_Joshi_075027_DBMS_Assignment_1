@@ -1,0 +1,5102 @@
+[
+  {
+    "employee_id": "EMP0001",
+    "name": "Aditya Malhotra",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL013",
+    "joining_date": "2019-04-07",
+    "employment_status": "Inactive",
+    "attendance_pct": 85.9
+  },
+  {
+    "employee_id": "EMP0002",
+    "name": "Anaya Khan",
+    "department": "Admin",
+    "salary_inr": 15500.0,
+    "client_id": "CL015",
+    "joining_date": "2025-02-14",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0003",
+    "name": "Amit Das",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL024",
+    "joining_date": "2025-10-03",
+    "employment_status": "Active",
+    "attendance_pct": 92.6
+  },
+  {
+    "employee_id": "EMP0004",
+    "name": "Rahul Malhotra",
+    "department": "Admin",
+    "salary_inr": 24500.0,
+    "client_id": "CL017",
+    "joining_date": "2022-09-10",
+    "employment_status": "Active",
+    "attendance_pct": 91.8
+  },
+  {
+    "employee_id": "EMP0005",
+    "name": "Reyansh Patel",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL019",
+    "joining_date": "2019-03-21",
+    "employment_status": "On Leave",
+    "attendance_pct": 96.9
+  },
+  {
+    "employee_id": "EMP0006",
+    "name": "Isha Sharma",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL020",
+    "joining_date": "2020-01-21",
+    "employment_status": "Active",
+    "attendance_pct": 97.4
+  },
+  {
+    "employee_id": "EMP0007",
+    "name": "Karan Das",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL003",
+    "joining_date": "2022-07-29",
+    "employment_status": "Active",
+    "attendance_pct": 85.7
+  },
+  {
+    "employee_id": "EMP0008",
+    "name": "Vivaan Malhotra",
+    "department": "HR",
+    "salary_inr": 31500.0,
+    "client_id": "CL005",
+    "joining_date": "2021-08-03",
+    "employment_status": "Inactive",
+    "attendance_pct": 97.6
+  },
+  {
+    "employee_id": "EMP0009",
+    "name": "Amit Mehta",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL022",
+    "joining_date": "2021-05-29",
+    "employment_status": "Active",
+    "attendance_pct": 92.5
+  },
+  {
+    "employee_id": "EMP0010",
+    "name": "Simran Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL024",
+    "joining_date": "2022-04-01",
+    "employment_status": "Active",
+    "attendance_pct": 92.8
+  },
+  {
+    "employee_id": "EMP0011",
+    "name": "Priya Sharma",
+    "department": "HR",
+    "salary_inr": 38000.0,
+    "client_id": "CL006",
+    "joining_date": "2025-05-08",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0012",
+    "name": "Kavya Patel",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL018",
+    "joining_date": "2022-10-12",
+    "employment_status": "Active",
+    "attendance_pct": 94.9
+  },
+  {
+    "employee_id": "EMP0013",
+    "name": "Kavya Gupta",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL010",
+    "joining_date": "2019-06-09",
+    "employment_status": "Active",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0014",
+    "name": "Karan Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL007",
+    "joining_date": "2025-06-17",
+    "employment_status": "Inactive",
+    "attendance_pct": 86.5
+  },
+  {
+    "employee_id": "EMP0015",
+    "name": "Arjun Gupta",
+    "department": "Admin",
+    "salary_inr": 20000.0,
+    "client_id": "CL004",
+    "joining_date": "2023-03-05",
+    "employment_status": "Active",
+    "attendance_pct": 97.3
+  },
+  {
+    "employee_id": "EMP0016",
+    "name": "Meera Malhotra",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL012",
+    "joining_date": "2023-09-27",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.0
+  },
+  {
+    "employee_id": "EMP0017",
+    "name": "Anaya Khan",
+    "department": "housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL017",
+    "joining_date": "2021-11-04",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.2
+  },
+  {
+    "employee_id": "EMP0018",
+    "name": "Simran Kapoor",
+    "department": "Operations",
+    "salary_inr": 22500.0,
+    "client_id": "CL019",
+    "joining_date": "2023-08-28",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0019",
+    "name": "Vivaan Verma",
+    "department": "Payroll",
+    "salary_inr": 27000.0,
+    "client_id": "CL003",
+    "joining_date": "2021-01-26",
+    "employment_status": "Active",
+    "attendance_pct": 86.8
+  },
+  {
+    "employee_id": "EMP0020",
+    "name": "Vihaan Malhotra",
+    "department": "Operations",
+    "salary_inr": 29000.0,
+    "client_id": "CL019",
+    "joining_date": "2021-03-07",
+    "employment_status": "Active",
+    "attendance_pct": 90.0
+  },
+  {
+    "employee_id": "EMP0021",
+    "name": "Diya Patel",
+    "department": "Admin",
+    "salary_inr": 22000.0,
+    "client_id": "CL017",
+    "joining_date": "2020-01-23",
+    "employment_status": "Active",
+    "attendance_pct": 92.6
+  },
+  {
+    "employee_id": "EMP0022",
+    "name": "Anaya Khan",
+    "department": "Payroll",
+    "salary_inr": 25500.0,
+    "client_id": "CL017",
+    "joining_date": "2021-02-16",
+    "employment_status": "Active",
+    "attendance_pct": 93.3
+  },
+  {
+    "employee_id": "EMP0023",
+    "name": "Riya Verma",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL007",
+    "joining_date": "2019-10-01",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.8
+  },
+  {
+    "employee_id": "EMP0024",
+    "name": "Neha Sharma",
+    "department": "Recruitment",
+    "salary_inr": 23500.0,
+    "client_id": "CL016",
+    "joining_date": "2023-03-02",
+    "employment_status": "Inactive",
+    "attendance_pct": 88.9
+  },
+  {
+    "employee_id": "EMP0025",
+    "name": "Vivaan Patel",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL001",
+    "joining_date": "2021-10-15",
+    "employment_status": "Active",
+    "attendance_pct": 84.3
+  },
+  {
+    "employee_id": "EMP0026",
+    "name": "Vivaan Malhotra",
+    "department": "Payroll",
+    "salary_inr": 23000.0,
+    "client_id": "CL013",
+    "joining_date": "2019-05-12",
+    "employment_status": "Active",
+    "attendance_pct": 83.8
+  },
+  {
+    "employee_id": "EMP0027",
+    "name": "Karan Gupta",
+    "department": "Recruitment",
+    "salary_inr": 23500.0,
+    "client_id": "CL002",
+    "joining_date": "2019-01-16",
+    "employment_status": "On Leave",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0028",
+    "name": "Aanya Rao",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL008",
+    "joining_date": "2021-06-03",
+    "employment_status": "On Leave",
+    "attendance_pct": 92.3
+  },
+  {
+    "employee_id": "EMP0029",
+    "name": "Neha Gupta",
+    "department": "Payroll",
+    "salary_inr": 32000.0,
+    "client_id": "CL004",
+    "joining_date": "2021-10-17",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.7
+  },
+  {
+    "employee_id": "EMP0030",
+    "name": "Aarav Joshi",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL003",
+    "joining_date": "2019-02-24",
+    "employment_status": "Inactive",
+    "attendance_pct": 94.0
+  },
+  {
+    "employee_id": "EMP0031",
+    "name": "Reyansh Gupta",
+    "department": "Admin",
+    "salary_inr": 24500.0,
+    "client_id": "CL023",
+    "joining_date": "2025-09-07",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.3
+  },
+  {
+    "employee_id": "EMP0032",
+    "name": "Kavya Malhotra",
+    "department": "Security",
+    "salary_inr": 14500.0,
+    "client_id": "CL006",
+    "joining_date": "2022-02-01",
+    "employment_status": "Active",
+    "attendance_pct": 83.7
+  },
+  {
+    "employee_id": "EMP0033",
+    "name": "Reyansh Malhotra",
+    "department": "Recruitment",
+    "salary_inr": 28500.0,
+    "client_id": "CL025",
+    "joining_date": "2025-04-15",
+    "employment_status": "On Leave",
+    "attendance_pct": 95.3
+  },
+  {
+    "employee_id": "EMP0034",
+    "name": "Rahul Malhotra",
+    "department": "Recruitment",
+    "salary_inr": 28000.0,
+    "client_id": "CL013",
+    "joining_date": "2022-10-04",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.1
+  },
+  {
+    "employee_id": "EMP0035",
+    "name": "Riya Khan",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL023",
+    "joining_date": "2022-10-03",
+    "employment_status": "Active",
+    "attendance_pct": 86.0
+  },
+  {
+    "employee_id": "EMP0036",
+    "name": "Anaya Khan",
+    "department": "HR",
+    "salary_inr": 23000.0,
+    "client_id": "CL014",
+    "joining_date": "2020-02-26",
+    "employment_status": "Active",
+    "attendance_pct": 98.4
+  },
+  {
+    "employee_id": "EMP0037",
+    "name": "Simran Sharma",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL025",
+    "joining_date": "2023-12-10",
+    "employment_status": "Active",
+    "attendance_pct": 89.9
+  },
+  {
+    "employee_id": "EMP0038",
+    "name": "Aditya Kapoor",
+    "department": "Operations",
+    "salary_inr": 27500.0,
+    "client_id": "CL007",
+    "joining_date": "2021-05-30",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0039",
+    "name": "Reyansh Das",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL019",
+    "joining_date": "2025-10-18",
+    "employment_status": "On Leave",
+    "attendance_pct": 87.1
+  },
+  {
+    "employee_id": "EMP0040",
+    "name": "Reyansh Rao",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL021",
+    "joining_date": "2021-06-09",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0041",
+    "name": "Diya Mehta",
+    "department": "Payroll",
+    "salary_inr": 34500.0,
+    "client_id": "CL005",
+    "joining_date": "2022-03-24",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0042",
+    "name": "Meera Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL007",
+    "joining_date": "2019-06-11",
+    "employment_status": "Active",
+    "attendance_pct": 98.2
+  },
+  {
+    "employee_id": "EMP0043",
+    "name": "Neha Singh",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL013",
+    "joining_date": "2020-04-08",
+    "employment_status": "Active",
+    "attendance_pct": 92.5
+  },
+  {
+    "employee_id": "EMP0044",
+    "name": "Karan Khan",
+    "department": "Recruitment",
+    "salary_inr": 20000.0,
+    "client_id": "CL017",
+    "joining_date": "2024-07-23",
+    "employment_status": "Active",
+    "attendance_pct": 94.1
+  },
+  {
+    "employee_id": "EMP0045",
+    "name": "Simran Rao",
+    "department": "Housekeeping",
+    "salary_inr": 18500.0,
+    "client_id": "CL020",
+    "joining_date": "2023-12-10",
+    "employment_status": "Active",
+    "attendance_pct": 94.2
+  },
+  {
+    "employee_id": "EMP0046",
+    "name": "Riya Mehta",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL003",
+    "joining_date": "2024-10-08",
+    "employment_status": "Active",
+    "attendance_pct": 90.6
+  },
+  {
+    "employee_id": "EMP0047",
+    "name": "Aarav Rao",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL010",
+    "joining_date": "2025-09-22",
+    "employment_status": "On Leave",
+    "attendance_pct": 96.8
+  },
+  {
+    "employee_id": "EMP0048",
+    "name": "Amit Das",
+    "department": "Operations",
+    "salary_inr": null,
+    "client_id": "CL004",
+    "joining_date": "2025-03-26",
+    "employment_status": "Active",
+    "attendance_pct": 86.5
+  },
+  {
+    "employee_id": "EMP0049",
+    "name": "Vihaan Gupta",
+    "department": "Recruitment",
+    "salary_inr": 24000.0,
+    "client_id": "CL013",
+    "joining_date": "2021-07-05",
+    "employment_status": "Active",
+    "attendance_pct": 87.3
+  },
+  {
+    "employee_id": "EMP0050",
+    "name": "Reyansh Sharma",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL023",
+    "joining_date": "2021-04-05",
+    "employment_status": "Active",
+    "attendance_pct": 96.7
+  },
+  {
+    "employee_id": "EMP0051",
+    "name": "Aanya Singh",
+    "department": "Payroll",
+    "salary_inr": 29500.0,
+    "client_id": "CL004",
+    "joining_date": "2019-04-03",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0052",
+    "name": "Simran Malhotra",
+    "department": "Recruitment",
+    "salary_inr": 22000.0,
+    "client_id": "CL020",
+    "joining_date": "2022-02-02",
+    "employment_status": "Active",
+    "attendance_pct": 88.1
+  },
+  {
+    "employee_id": "EMP0053",
+    "name": "Rahul Verma",
+    "department": "Payroll",
+    "salary_inr": 27000.0,
+    "client_id": "CL002",
+    "joining_date": "2024-06-25",
+    "employment_status": "Active",
+    "attendance_pct": 96.2
+  },
+  {
+    "employee_id": "EMP0054",
+    "name": "Isha Gupta",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL008",
+    "joining_date": "2023-10-16",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0055",
+    "name": "Anaya Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL023",
+    "joining_date": "2023-11-30",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.5
+  },
+  {
+    "employee_id": "EMP0056",
+    "name": "Amit Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 13000.0,
+    "client_id": "CL013",
+    "joining_date": "2023-05-02",
+    "employment_status": "Active",
+    "attendance_pct": 88.6
+  },
+  {
+    "employee_id": "EMP0057",
+    "name": "Meera Verma",
+    "department": "Recruitment",
+    "salary_inr": 27000.0,
+    "client_id": "CL022",
+    "joining_date": "2022-12-30",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0058",
+    "name": "Aarav Singh",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL001",
+    "joining_date": "2020-05-16",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0059",
+    "name": "Simran Verma",
+    "department": "Operations",
+    "salary_inr": 22000.0,
+    "client_id": "CL013",
+    "joining_date": "2024-05-10",
+    "employment_status": "Inactive",
+    "attendance_pct": 89.6
+  },
+  {
+    "employee_id": "EMP0060",
+    "name": "Vihaan Gupta",
+    "department": "Operations",
+    "salary_inr": 28000.0,
+    "client_id": "CL023",
+    "joining_date": "2019-05-25",
+    "employment_status": "Active",
+    "attendance_pct": 81.7
+  },
+  {
+    "employee_id": "EMP0061",
+    "name": "Simran Das",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL020",
+    "joining_date": "2025-03-04",
+    "employment_status": "Active",
+    "attendance_pct": 86.8
+  },
+  {
+    "employee_id": "EMP0062",
+    "name": "Isha Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 12500.0,
+    "client_id": "CL014",
+    "joining_date": "2025-01-05",
+    "employment_status": "On Leave",
+    "attendance_pct": 92.8
+  },
+  {
+    "employee_id": "EMP0063",
+    "name": "Meera Patel",
+    "department": "Housekeeping",
+    "salary_inr": 17500.0,
+    "client_id": "CL011",
+    "joining_date": "2025-05-20",
+    "employment_status": "Active",
+    "attendance_pct": 93.0
+  },
+  {
+    "employee_id": "EMP0064",
+    "name": "Anaya Kapoor",
+    "department": "Operations",
+    "salary_inr": 22000.0,
+    "client_id": "CL007",
+    "joining_date": "2025-01-13",
+    "employment_status": "Active",
+    "attendance_pct": 95.7
+  },
+  {
+    "employee_id": "EMP0065",
+    "name": "Riya Verma",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL023",
+    "joining_date": "2020-01-15",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0066",
+    "name": "Simran Verma",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL002",
+    "joining_date": "2024-07-26",
+    "employment_status": "Active",
+    "attendance_pct": 94.8
+  },
+  {
+    "employee_id": "EMP0067",
+    "name": "Kavya Singh",
+    "department": "Recruitment",
+    "salary_inr": 27000.0,
+    "client_id": "CL003",
+    "joining_date": "2022-07-24",
+    "employment_status": "Active",
+    "attendance_pct": 95.0
+  },
+  {
+    "employee_id": "EMP0068",
+    "name": "Karan Gupta",
+    "department": "Recruitment",
+    "salary_inr": 25000.0,
+    "client_id": "CL005",
+    "joining_date": "2021-01-17",
+    "employment_status": "Inactive",
+    "attendance_pct": 97.3
+  },
+  {
+    "employee_id": "EMP0069",
+    "name": "Simran Rao",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL022",
+    "joining_date": "2024-03-02",
+    "employment_status": "Active",
+    "attendance_pct": 80.8
+  },
+  {
+    "employee_id": "EMP0070",
+    "name": "Karan Khan",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL003",
+    "joining_date": "2020-04-21",
+    "employment_status": "Active",
+    "attendance_pct": 97.4
+  },
+  {
+    "employee_id": "EMP0071",
+    "name": "Rahul Singh",
+    "department": "Payroll",
+    "salary_inr": 32000.0,
+    "client_id": "CL002",
+    "joining_date": "2020-06-19",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0072",
+    "name": "Anaya Malhotra",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL022",
+    "joining_date": "2019-12-30",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.6
+  },
+  {
+    "employee_id": "EMP0073",
+    "name": "Anaya Das",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL025",
+    "joining_date": "2022-01-29",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0074",
+    "name": "Amit Rao",
+    "department": "housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL012",
+    "joining_date": "2025-07-02",
+    "employment_status": "Active",
+    "attendance_pct": 86.7
+  },
+  {
+    "employee_id": "EMP0075",
+    "name": "Neha Rao",
+    "department": "Housekeeping",
+    "salary_inr": 13000.0,
+    "client_id": "CL018",
+    "joining_date": "2021-01-31",
+    "employment_status": "Inactive",
+    "attendance_pct": 87.1
+  },
+  {
+    "employee_id": "EMP0076",
+    "name": "Reyansh Verma",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL013",
+    "joining_date": "2025-09-10",
+    "employment_status": "Inactive",
+    "attendance_pct": 85.5
+  },
+  {
+    "employee_id": "EMP0077",
+    "name": "Simran Rao",
+    "department": "Operations",
+    "salary_inr": 29500.0,
+    "client_id": "CL019",
+    "joining_date": "2024-01-31",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0078",
+    "name": "Simran Mehta",
+    "department": "Operations",
+    "salary_inr": 22000.0,
+    "client_id": "CL011",
+    "joining_date": "2021-02-17",
+    "employment_status": "Active",
+    "attendance_pct": 98.8
+  },
+  {
+    "employee_id": "EMP0079",
+    "name": "Karan Mehta",
+    "department": "Operations",
+    "salary_inr": 25000.0,
+    "client_id": "CL021",
+    "joining_date": "2020-08-26",
+    "employment_status": "On Leave",
+    "attendance_pct": 92.1
+  },
+  {
+    "employee_id": "EMP0080",
+    "name": "Karan Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL024",
+    "joining_date": "2025-06-08",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0081",
+    "name": "Arjun Rao",
+    "department": "recruitment",
+    "salary_inr": 22500.0,
+    "client_id": "CL024",
+    "joining_date": "2021-11-16",
+    "employment_status": "Active",
+    "attendance_pct": 80.9
+  },
+  {
+    "employee_id": "EMP0082",
+    "name": "Meera Gupta",
+    "department": "HR",
+    "salary_inr": 31000.0,
+    "client_id": "CL024",
+    "joining_date": "2025-08-30",
+    "employment_status": "Inactive",
+    "attendance_pct": 99.4
+  },
+  {
+    "employee_id": "EMP0083",
+    "name": "Anaya Mehta",
+    "department": "Payroll",
+    "salary_inr": 26500.0,
+    "client_id": "CL012",
+    "joining_date": "2021-02-22",
+    "employment_status": "Active",
+    "attendance_pct": 96.7
+  },
+  {
+    "employee_id": "EMP0084",
+    "name": "Meera Das",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL025",
+    "joining_date": "2021-04-03",
+    "employment_status": "On Leave",
+    "attendance_pct": 95.3
+  },
+  {
+    "employee_id": "EMP0085",
+    "name": "Kavya Sharma",
+    "department": "HR",
+    "salary_inr": 25500.0,
+    "client_id": "CL003",
+    "joining_date": "2022-10-25",
+    "employment_status": "Inactive",
+    "attendance_pct": 78.6
+  },
+  {
+    "employee_id": "EMP0086",
+    "name": "Neha Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL021",
+    "joining_date": "2023-10-25",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0087",
+    "name": "Rohit Mehta",
+    "department": "Housekeeping",
+    "salary_inr": 17000.0,
+    "client_id": "CL018",
+    "joining_date": "2023-06-04",
+    "employment_status": "Active",
+    "attendance_pct": 91.5
+  },
+  {
+    "employee_id": "EMP0088",
+    "name": "Aarav Joshi",
+    "department": "Payroll",
+    "salary_inr": 19000.0,
+    "client_id": "CL002",
+    "joining_date": "2022-04-09",
+    "employment_status": "On Leave",
+    "attendance_pct": 99.7
+  },
+  {
+    "employee_id": "EMP0089",
+    "name": "Rohit Mehta",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL015",
+    "joining_date": "2023-06-29",
+    "employment_status": "Active",
+    "attendance_pct": 99.0
+  },
+  {
+    "employee_id": "EMP0090",
+    "name": "Rahul Rao",
+    "department": "HR",
+    "salary_inr": 28000.0,
+    "client_id": "CL006",
+    "joining_date": "2025-07-04",
+    "employment_status": "Active",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0091",
+    "name": "Anaya Khan",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL021",
+    "joining_date": "2022-05-11",
+    "employment_status": "Inactive",
+    "attendance_pct": 99.3
+  },
+  {
+    "employee_id": "EMP0092",
+    "name": "Aanya Khan",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL004",
+    "joining_date": "2019-09-09",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0093",
+    "name": "Amit Singh",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL016",
+    "joining_date": "2023-02-10",
+    "employment_status": "Active",
+    "attendance_pct": 95.4
+  },
+  {
+    "employee_id": "EMP0094",
+    "name": "Priya Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 17500.0,
+    "client_id": "CL004",
+    "joining_date": "2022-12-19",
+    "employment_status": "Active",
+    "attendance_pct": 87.2
+  },
+  {
+    "employee_id": "EMP0095",
+    "name": "Reyansh Rao",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL016",
+    "joining_date": "2025-08-05",
+    "employment_status": "Active",
+    "attendance_pct": 96.8
+  },
+  {
+    "employee_id": "EMP0096",
+    "name": "Kavya Khan",
+    "department": "Operations",
+    "salary_inr": 25500.0,
+    "client_id": "CL013",
+    "joining_date": "2023-04-17",
+    "employment_status": "Active",
+    "attendance_pct": 94.5
+  },
+  {
+    "employee_id": "EMP0097",
+    "name": "Rahul Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL016",
+    "joining_date": "2022-09-05",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0098",
+    "name": "Riya Patel",
+    "department": "Admin",
+    "salary_inr": 23000.0,
+    "client_id": "CL001",
+    "joining_date": "2024-11-23",
+    "employment_status": "Active",
+    "attendance_pct": 86.7
+  },
+  {
+    "employee_id": "EMP0099",
+    "name": "Meera Joshi",
+    "department": "Security",
+    "salary_inr": 14000.0,
+    "client_id": "CL005",
+    "joining_date": "2020-05-14",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0100",
+    "name": "Aanya Mehta",
+    "department": "Security",
+    "salary_inr": 18000.0,
+    "client_id": "CL006",
+    "joining_date": "2024-06-10",
+    "employment_status": "Inactive",
+    "attendance_pct": 81.8
+  },
+  {
+    "employee_id": "EMP0101",
+    "name": "Rahul Gupta",
+    "department": "Admin",
+    "salary_inr": 24000.0,
+    "client_id": "CL001",
+    "joining_date": "2023-07-22",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0102",
+    "name": "Vihaan Rao",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL017",
+    "joining_date": "2020-11-17",
+    "employment_status": "Inactive",
+    "attendance_pct": 81.6
+  },
+  {
+    "employee_id": "EMP0103",
+    "name": "Karan Sharma",
+    "department": "Admin",
+    "salary_inr": 24000.0,
+    "client_id": "CL021",
+    "joining_date": "2024-03-23",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0104",
+    "name": "Riya Verma",
+    "department": "HR",
+    "salary_inr": 30500.0,
+    "client_id": "CL001",
+    "joining_date": "2024-02-06",
+    "employment_status": "Inactive",
+    "attendance_pct": 89.8
+  },
+  {
+    "employee_id": "EMP0105",
+    "name": "Aditya Joshi",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL015",
+    "joining_date": "2019-11-16",
+    "employment_status": "Active",
+    "attendance_pct": 91.7
+  },
+  {
+    "employee_id": "EMP0106",
+    "name": "Aarav Sharma",
+    "department": "Operations",
+    "salary_inr": 22500.0,
+    "client_id": "CL002",
+    "joining_date": "2021-08-03",
+    "employment_status": "On Leave",
+    "attendance_pct": 95.9
+  },
+  {
+    "employee_id": "EMP0107",
+    "name": "Aarav Joshi",
+    "department": "HR",
+    "salary_inr": 26000.0,
+    "client_id": "CL016",
+    "joining_date": "2019-08-28",
+    "employment_status": "Active",
+    "attendance_pct": 95.9
+  },
+  {
+    "employee_id": "EMP0108",
+    "name": "Arjun Gupta",
+    "department": "Admin",
+    "salary_inr": 21500.0,
+    "client_id": "CL002",
+    "joining_date": "2022-09-26",
+    "employment_status": "Active",
+    "attendance_pct": 89.5
+  },
+  {
+    "employee_id": "EMP0109",
+    "name": "Priya Patel",
+    "department": "Payroll",
+    "salary_inr": 30000.0,
+    "client_id": "CL014",
+    "joining_date": "2022-11-04",
+    "employment_status": "On Leave",
+    "attendance_pct": 97.3
+  },
+  {
+    "employee_id": "EMP0110",
+    "name": "Kavya Rao",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL003",
+    "joining_date": "2022-06-27",
+    "employment_status": "Active",
+    "attendance_pct": 91.1
+  },
+  {
+    "employee_id": "EMP0111",
+    "name": "Isha Rao",
+    "department": "Operations",
+    "salary_inr": 27000.0,
+    "client_id": "CL001",
+    "joining_date": "2023-08-15",
+    "employment_status": "Active",
+    "attendance_pct": 97.5
+  },
+  {
+    "employee_id": "EMP0112",
+    "name": "Rahul Kapoor",
+    "department": "Recruitment",
+    "salary_inr": 26000.0,
+    "client_id": "CL009",
+    "joining_date": "2021-01-04",
+    "employment_status": "Active",
+    "attendance_pct": 97.1
+  },
+  {
+    "employee_id": "EMP0113",
+    "name": "Anaya Rao",
+    "department": "Security",
+    "salary_inr": 18000.0,
+    "client_id": "CL023",
+    "joining_date": "2024-07-25",
+    "employment_status": "Active",
+    "attendance_pct": 83.4
+  },
+  {
+    "employee_id": "EMP0114",
+    "name": "Isha Rao",
+    "department": "Operations",
+    "salary_inr": 25500.0,
+    "client_id": "CL021",
+    "joining_date": "2025-07-24",
+    "employment_status": "Inactive",
+    "attendance_pct": 82.5
+  },
+  {
+    "employee_id": "EMP0115",
+    "name": "Reyansh Rao",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL016",
+    "joining_date": "2024-02-21",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0116",
+    "name": "Reyansh Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL007",
+    "joining_date": "2025-08-18",
+    "employment_status": "On Leave",
+    "attendance_pct": 89.4
+  },
+  {
+    "employee_id": "EMP0117",
+    "name": "Meera Patel",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL016",
+    "joining_date": "2023-12-16",
+    "employment_status": "On Leave",
+    "attendance_pct": 85.4
+  },
+  {
+    "employee_id": "EMP0118",
+    "name": "Reyansh Joshi",
+    "department": "Payroll",
+    "salary_inr": 27000.0,
+    "client_id": "CL011",
+    "joining_date": "2024-05-02",
+    "employment_status": "Active",
+    "attendance_pct": 75.9
+  },
+  {
+    "employee_id": "EMP0119",
+    "name": "Aarav Singh",
+    "department": "Payroll",
+    "salary_inr": 23000.0,
+    "client_id": "CL008",
+    "joining_date": "2024-07-20",
+    "employment_status": "Active",
+    "attendance_pct": 99.9
+  },
+  {
+    "employee_id": "EMP0120",
+    "name": "Kavya Sharma",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL016",
+    "joining_date": "2020-05-28",
+    "employment_status": "Active",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0121",
+    "name": "Priya Rao",
+    "department": "Admin",
+    "salary_inr": 23000.0,
+    "client_id": "CL025",
+    "joining_date": "2024-06-12",
+    "employment_status": "On Leave",
+    "attendance_pct": 95.5
+  },
+  {
+    "employee_id": "EMP0122",
+    "name": "Amit Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL002",
+    "joining_date": "2021-01-26",
+    "employment_status": "On Leave",
+    "attendance_pct": 86.2
+  },
+  {
+    "employee_id": "EMP0123",
+    "name": "Vivaan Das",
+    "department": "HR",
+    "salary_inr": 28500.0,
+    "client_id": "CL001",
+    "joining_date": "2021-04-22",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.4
+  },
+  {
+    "employee_id": "EMP0124",
+    "name": "Anaya Verma",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL025",
+    "joining_date": "2020-11-13",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.1
+  },
+  {
+    "employee_id": "EMP0125",
+    "name": "Isha Rao",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL008",
+    "joining_date": "2024-08-20",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0126",
+    "name": "Priya Kapoor",
+    "department": "Security",
+    "salary_inr": 14500.0,
+    "client_id": "CL005",
+    "joining_date": "2019-08-07",
+    "employment_status": "Active",
+    "attendance_pct": 97.5
+  },
+  {
+    "employee_id": "EMP0127",
+    "name": "Amit Sharma",
+    "department": "security",
+    "salary_inr": 18000.0,
+    "client_id": "CL011",
+    "joining_date": "2019-01-16",
+    "employment_status": "Active",
+    "attendance_pct": 86.5
+  },
+  {
+    "employee_id": "EMP0128",
+    "name": "Riya Kapoor",
+    "department": "housekeeping",
+    "salary_inr": 17000.0,
+    "client_id": "CL017",
+    "joining_date": "2025-09-29",
+    "employment_status": "Inactive",
+    "attendance_pct": 94.9
+  },
+  {
+    "employee_id": "EMP0129",
+    "name": "Aanya Kapoor",
+    "department": "Recruitment",
+    "salary_inr": 25000.0,
+    "client_id": "CL022",
+    "joining_date": "2024-03-13",
+    "employment_status": "Active",
+    "attendance_pct": 88.3
+  },
+  {
+    "employee_id": "EMP0130",
+    "name": "Meera Verma",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL025",
+    "joining_date": "2021-01-04",
+    "employment_status": "Active",
+    "attendance_pct": 84.3
+  },
+  {
+    "employee_id": "EMP0131",
+    "name": "Isha Malhotra",
+    "department": "security",
+    "salary_inr": 16000.0,
+    "client_id": "CL021",
+    "joining_date": "2025-09-19",
+    "employment_status": "Active",
+    "attendance_pct": 93.9
+  },
+  {
+    "employee_id": "EMP0132",
+    "name": "Aditya Verma",
+    "department": "Admin",
+    "salary_inr": 26000.0,
+    "client_id": "CL009",
+    "joining_date": "2024-03-11",
+    "employment_status": "Active",
+    "attendance_pct": 93.0
+  },
+  {
+    "employee_id": "EMP0133",
+    "name": "Rahul Sharma",
+    "department": "Admin",
+    "salary_inr": 25000.0,
+    "client_id": "CL006",
+    "joining_date": "2019-06-17",
+    "employment_status": "Active",
+    "attendance_pct": 82.7
+  },
+  {
+    "employee_id": "EMP0134",
+    "name": "Reyansh Gupta",
+    "department": "Admin",
+    "salary_inr": 19000.0,
+    "client_id": "CL010",
+    "joining_date": "2021-04-11",
+    "employment_status": "Active",
+    "attendance_pct": 96.2
+  },
+  {
+    "employee_id": "EMP0135",
+    "name": "Priya Singh",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL018",
+    "joining_date": "2021-06-05",
+    "employment_status": "Inactive",
+    "attendance_pct": 81.6
+  },
+  {
+    "employee_id": "EMP0136",
+    "name": "Arjun Singh",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL013",
+    "joining_date": "2024-09-12",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.2
+  },
+  {
+    "employee_id": "EMP0137",
+    "name": "Priya Joshi",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL001",
+    "joining_date": "2022-06-17",
+    "employment_status": "Active",
+    "attendance_pct": 92.3
+  },
+  {
+    "employee_id": "EMP0138",
+    "name": "Kavya Gupta",
+    "department": "HR",
+    "salary_inr": 30000.0,
+    "client_id": "CL019",
+    "joining_date": "2022-06-27",
+    "employment_status": "Active",
+    "attendance_pct": 97.2
+  },
+  {
+    "employee_id": "EMP0139",
+    "name": "Aarav Patel",
+    "department": "Recruitment",
+    "salary_inr": 21000.0,
+    "client_id": "CL003",
+    "joining_date": "2019-03-26",
+    "employment_status": "Active",
+    "attendance_pct": 91.2
+  },
+  {
+    "employee_id": "EMP0140",
+    "name": "Aanya Gupta",
+    "department": "Recruitment",
+    "salary_inr": 21500.0,
+    "client_id": "CL019",
+    "joining_date": "2022-07-28",
+    "employment_status": "Active",
+    "attendance_pct": 80.2
+  },
+  {
+    "employee_id": "EMP0141",
+    "name": "Aarav Sharma",
+    "department": "Recruitment",
+    "salary_inr": 31000.0,
+    "client_id": "CL018",
+    "joining_date": "2024-02-26",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.9
+  },
+  {
+    "employee_id": "EMP0142",
+    "name": "Aarav Rao",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL005",
+    "joining_date": "2022-04-17",
+    "employment_status": "Active",
+    "attendance_pct": 97.1
+  },
+  {
+    "employee_id": "EMP0143",
+    "name": "Isha Rao",
+    "department": "Security",
+    "salary_inr": 14500.0,
+    "client_id": "CL016",
+    "joining_date": "2023-07-21",
+    "employment_status": "Inactive",
+    "attendance_pct": 88.0
+  },
+  {
+    "employee_id": "EMP0144",
+    "name": "Vihaan Joshi",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL007",
+    "joining_date": "2025-08-14",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0145",
+    "name": "Vivaan Patel",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL005",
+    "joining_date": "2023-08-21",
+    "employment_status": "On Leave",
+    "attendance_pct": 87.0
+  },
+  {
+    "employee_id": "EMP0146",
+    "name": "Isha Malhotra",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL002",
+    "joining_date": "2023-09-29",
+    "employment_status": "Active",
+    "attendance_pct": 90.9
+  },
+  {
+    "employee_id": "EMP0147",
+    "name": "Aanya Sharma",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL016",
+    "joining_date": "2019-01-24",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.1
+  },
+  {
+    "employee_id": "EMP0148",
+    "name": "Meera Khan",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL010",
+    "joining_date": "2019-09-22",
+    "employment_status": "Active",
+    "attendance_pct": 87.9
+  },
+  {
+    "employee_id": "EMP0149",
+    "name": "Vivaan Singh",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL007",
+    "joining_date": "2023-06-10",
+    "employment_status": "Active",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0150",
+    "name": "Aditya Khan",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL022",
+    "joining_date": "2023-03-06",
+    "employment_status": "On Leave",
+    "attendance_pct": 85.5
+  },
+  {
+    "employee_id": "EMP0151",
+    "name": "Aanya Sharma",
+    "department": "HR",
+    "salary_inr": 24000.0,
+    "client_id": "CL007",
+    "joining_date": "2020-07-20",
+    "employment_status": "Active",
+    "attendance_pct": 86.2
+  },
+  {
+    "employee_id": "EMP0152",
+    "name": "Amit Verma",
+    "department": "HR",
+    "salary_inr": 25500.0,
+    "client_id": "CL018",
+    "joining_date": "2025-05-10",
+    "employment_status": "Active",
+    "attendance_pct": 85.3
+  },
+  {
+    "employee_id": "EMP0153",
+    "name": "Diya Das",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL001",
+    "joining_date": "2023-09-30",
+    "employment_status": "Active",
+    "attendance_pct": 88.4
+  },
+  {
+    "employee_id": "EMP0154",
+    "name": "Aarav Mehta",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL013",
+    "joining_date": "2021-07-06",
+    "employment_status": "Active",
+    "attendance_pct": 89.9
+  },
+  {
+    "employee_id": "EMP0155",
+    "name": "Anaya Mehta",
+    "department": "Recruitment",
+    "salary_inr": 21000.0,
+    "client_id": "CL024",
+    "joining_date": "2024-10-31",
+    "employment_status": "Active",
+    "attendance_pct": 86.1
+  },
+  {
+    "employee_id": "EMP0156",
+    "name": "Diya Sharma",
+    "department": "HR",
+    "salary_inr": 23000.0,
+    "client_id": "CL015",
+    "joining_date": "2025-08-30",
+    "employment_status": "Active",
+    "attendance_pct": 93.6
+  },
+  {
+    "employee_id": "EMP0157",
+    "name": "Isha Malhotra",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL017",
+    "joining_date": "2020-07-08",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0158",
+    "name": "Anaya Verma",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL024",
+    "joining_date": "2019-10-23",
+    "employment_status": "Active",
+    "attendance_pct": 85.3
+  },
+  {
+    "employee_id": "EMP0159",
+    "name": "Simran Verma",
+    "department": "Recruitment",
+    "salary_inr": 26000.0,
+    "client_id": "CL013",
+    "joining_date": "2019-06-05",
+    "employment_status": "Active",
+    "attendance_pct": 90.8
+  },
+  {
+    "employee_id": "EMP0160",
+    "name": "Aditya Verma",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL008",
+    "joining_date": "2024-01-05",
+    "employment_status": "Active",
+    "attendance_pct": 93.3
+  },
+  {
+    "employee_id": "EMP0161",
+    "name": "Rahul Singh",
+    "department": "Admin",
+    "salary_inr": 22500.0,
+    "client_id": "CL024",
+    "joining_date": "2022-02-24",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0162",
+    "name": "Neha Singh",
+    "department": "admin",
+    "salary_inr": 25500.0,
+    "client_id": "CL022",
+    "joining_date": "2021-10-01",
+    "employment_status": "Active",
+    "attendance_pct": 90.8
+  },
+  {
+    "employee_id": "EMP0163",
+    "name": "Aarav Kapoor",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL011",
+    "joining_date": "2022-05-23",
+    "employment_status": "Active",
+    "attendance_pct": 83.9
+  },
+  {
+    "employee_id": "EMP0164",
+    "name": "Neha Sharma",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL008",
+    "joining_date": "2021-12-03",
+    "employment_status": "Inactive",
+    "attendance_pct": 95.7
+  },
+  {
+    "employee_id": "EMP0165",
+    "name": "Karan Khan",
+    "department": "recruitment",
+    "salary_inr": 24000.0,
+    "client_id": "CL007",
+    "joining_date": "2021-09-13",
+    "employment_status": "Active",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0166",
+    "name": "Vivaan Mehta",
+    "department": "HR",
+    "salary_inr": 26500.0,
+    "client_id": "CL022",
+    "joining_date": "2022-11-13",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0167",
+    "name": "Meera Verma",
+    "department": "Operations",
+    "salary_inr": 26000.0,
+    "client_id": "CL011",
+    "joining_date": "2021-01-20",
+    "employment_status": "Inactive",
+    "attendance_pct": 79.5
+  },
+  {
+    "employee_id": "EMP0168",
+    "name": "Isha Das",
+    "department": "HR",
+    "salary_inr": 35500.0,
+    "client_id": "CL003",
+    "joining_date": "2020-11-20",
+    "employment_status": "On Leave",
+    "attendance_pct": 84.8
+  },
+  {
+    "employee_id": "EMP0169",
+    "name": "Arjun Mehta",
+    "department": "HR",
+    "salary_inr": 28500.0,
+    "client_id": "CL021",
+    "joining_date": "2019-02-21",
+    "employment_status": "Active",
+    "attendance_pct": 82.5
+  },
+  {
+    "employee_id": "EMP0170",
+    "name": "Simran Singh",
+    "department": "Security",
+    "salary_inr": 14500.0,
+    "client_id": "CL014",
+    "joining_date": "2023-09-04",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0171",
+    "name": "Rohit Singh",
+    "department": "Security",
+    "salary_inr": 21000.0,
+    "client_id": "CL017",
+    "joining_date": "2020-01-04",
+    "employment_status": "Inactive",
+    "attendance_pct": 89.7
+  },
+  {
+    "employee_id": "EMP0172",
+    "name": "Neha Rao",
+    "department": "Security",
+    "salary_inr": 23000.0,
+    "client_id": "CL021",
+    "joining_date": "2020-07-27",
+    "employment_status": "On Leave",
+    "attendance_pct": 83.1
+  },
+  {
+    "employee_id": "EMP0173",
+    "name": "Anaya Joshi",
+    "department": "HR",
+    "salary_inr": 26500.0,
+    "client_id": "CL016",
+    "joining_date": "2021-10-22",
+    "employment_status": "Active",
+    "attendance_pct": 97.7
+  },
+  {
+    "employee_id": "EMP0174",
+    "name": "Aanya Khan",
+    "department": "HR",
+    "salary_inr": 26500.0,
+    "client_id": "CL013",
+    "joining_date": "2021-09-10",
+    "employment_status": "On Leave",
+    "attendance_pct": 94.0
+  },
+  {
+    "employee_id": "EMP0175",
+    "name": "Simran Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 12500.0,
+    "client_id": "CL014",
+    "joining_date": "2019-01-01",
+    "employment_status": "Active",
+    "attendance_pct": 86.6
+  },
+  {
+    "employee_id": "EMP0176",
+    "name": "Vivaan Das",
+    "department": "Recruitment",
+    "salary_inr": 21500.0,
+    "client_id": "CL001",
+    "joining_date": "2024-12-06",
+    "employment_status": "Active",
+    "attendance_pct": 94.1
+  },
+  {
+    "employee_id": "EMP0177",
+    "name": "Isha Singh",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL019",
+    "joining_date": "2020-01-05",
+    "employment_status": "Active",
+    "attendance_pct": 82.9
+  },
+  {
+    "employee_id": "EMP0178",
+    "name": "Reyansh Mehta",
+    "department": "Security",
+    "salary_inr": 18000.0,
+    "client_id": "CL011",
+    "joining_date": "2021-04-27",
+    "employment_status": "Active",
+    "attendance_pct": 86.5
+  },
+  {
+    "employee_id": "EMP0179",
+    "name": "Diya Das",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL008",
+    "joining_date": "2021-02-24",
+    "employment_status": "Active",
+    "attendance_pct": 95.0
+  },
+  {
+    "employee_id": "EMP0180",
+    "name": "Amit Singh",
+    "department": "Recruitment",
+    "salary_inr": 22500.0,
+    "client_id": "CL006",
+    "joining_date": "2023-12-07",
+    "employment_status": "Active",
+    "attendance_pct": 85.1
+  },
+  {
+    "employee_id": "EMP0181",
+    "name": "Vivaan Khan",
+    "department": "HR",
+    "salary_inr": 32000.0,
+    "client_id": "CL012",
+    "joining_date": "2024-01-25",
+    "employment_status": "Active",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0182",
+    "name": "Vivaan Mehta",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL014",
+    "joining_date": "2023-02-15",
+    "employment_status": "Inactive",
+    "attendance_pct": 97.0
+  },
+  {
+    "employee_id": "EMP0183",
+    "name": "Amit Das",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL019",
+    "joining_date": "2022-06-25",
+    "employment_status": "Active",
+    "attendance_pct": 89.0
+  },
+  {
+    "employee_id": "EMP0184",
+    "name": "Arjun Patel",
+    "department": "Housekeeping",
+    "salary_inr": 17500.0,
+    "client_id": "CL015",
+    "joining_date": "2021-01-12",
+    "employment_status": "Active",
+    "attendance_pct": 85.2
+  },
+  {
+    "employee_id": "EMP0185",
+    "name": "Amit Rao",
+    "department": "HR",
+    "salary_inr": 22500.0,
+    "client_id": "CL021",
+    "joining_date": "2025-04-14",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.4
+  },
+  {
+    "employee_id": "EMP0186",
+    "name": "Priya Verma",
+    "department": "operations",
+    "salary_inr": 26500.0,
+    "client_id": "CL016",
+    "joining_date": "2025-10-15",
+    "employment_status": "Active",
+    "attendance_pct": 93.5
+  },
+  {
+    "employee_id": "EMP0187",
+    "name": "Amit Patel",
+    "department": "Operations",
+    "salary_inr": 31000.0,
+    "client_id": "CL018",
+    "joining_date": "2023-11-20",
+    "employment_status": "On Leave",
+    "attendance_pct": 87.9
+  },
+  {
+    "employee_id": "EMP0188",
+    "name": "Arjun Sharma",
+    "department": "Operations",
+    "salary_inr": 27500.0,
+    "client_id": "CL009",
+    "joining_date": "2020-02-10",
+    "employment_status": "Active",
+    "attendance_pct": 93.0
+  },
+  {
+    "employee_id": "EMP0189",
+    "name": "Aarav Malhotra",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL005",
+    "joining_date": "2021-11-30",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.5
+  },
+  {
+    "employee_id": "EMP0190",
+    "name": "Neha Das",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL002",
+    "joining_date": "2023-08-07",
+    "employment_status": "Inactive",
+    "attendance_pct": 96.0
+  },
+  {
+    "employee_id": "EMP0191",
+    "name": "Isha Joshi",
+    "department": "Payroll",
+    "salary_inr": 26000.0,
+    "client_id": "CL016",
+    "joining_date": "2022-11-10",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0192",
+    "name": "Arjun Patel",
+    "department": "Payroll",
+    "salary_inr": 26500.0,
+    "client_id": "CL007",
+    "joining_date": "2019-10-23",
+    "employment_status": "Active",
+    "attendance_pct": 98.4
+  },
+  {
+    "employee_id": "EMP0193",
+    "name": "Kavya Gupta",
+    "department": "Operations",
+    "salary_inr": 24000.0,
+    "client_id": "CL006",
+    "joining_date": "2023-02-26",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0194",
+    "name": "Isha Malhotra",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL017",
+    "joining_date": "2021-08-11",
+    "employment_status": "On Leave",
+    "attendance_pct": 94.4
+  },
+  {
+    "employee_id": "EMP0195",
+    "name": "Neha Joshi",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL013",
+    "joining_date": "2021-08-15",
+    "employment_status": "Active",
+    "attendance_pct": 89.9
+  },
+  {
+    "employee_id": "EMP0196",
+    "name": "Neha Das",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL012",
+    "joining_date": "2021-08-12",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0197",
+    "name": "Anaya Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 17500.0,
+    "client_id": "CL023",
+    "joining_date": "2021-06-16",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0198",
+    "name": "Aarav Malhotra",
+    "department": "Operations",
+    "salary_inr": 27500.0,
+    "client_id": "CL025",
+    "joining_date": "2024-02-09",
+    "employment_status": "Inactive",
+    "attendance_pct": 98.7
+  },
+  {
+    "employee_id": "EMP0199",
+    "name": "Rahul Das",
+    "department": "Admin",
+    "salary_inr": 23500.0,
+    "client_id": "CL013",
+    "joining_date": "2024-11-16",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0200",
+    "name": "Isha Mehta",
+    "department": "Recruitment",
+    "salary_inr": 20500.0,
+    "client_id": "CL025",
+    "joining_date": "2020-08-31",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0201",
+    "name": "Kavya Das",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL020",
+    "joining_date": "2022-03-02",
+    "employment_status": "Active",
+    "attendance_pct": 86.6
+  },
+  {
+    "employee_id": "EMP0202",
+    "name": "Arjun Verma",
+    "department": "Operations",
+    "salary_inr": 25000.0,
+    "client_id": "CL019",
+    "joining_date": "2024-07-23",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0203",
+    "name": "Anaya Khan",
+    "department": "Housekeeping",
+    "salary_inr": 17500.0,
+    "client_id": "CL002",
+    "joining_date": "2019-10-16",
+    "employment_status": "Active",
+    "attendance_pct": 93.9
+  },
+  {
+    "employee_id": "EMP0204",
+    "name": "Aditya Rao",
+    "department": "Admin",
+    "salary_inr": 23500.0,
+    "client_id": "CL013",
+    "joining_date": "2019-09-07",
+    "employment_status": "On Leave",
+    "attendance_pct": 96.2
+  },
+  {
+    "employee_id": "EMP0205",
+    "name": "Rohit Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 17000.0,
+    "client_id": "CL013",
+    "joining_date": "2023-05-14",
+    "employment_status": "Active",
+    "attendance_pct": 81.7
+  },
+  {
+    "employee_id": "EMP0206",
+    "name": "Karan Das",
+    "department": "Operations",
+    "salary_inr": 27500.0,
+    "client_id": "CL016",
+    "joining_date": "2020-07-22",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0207",
+    "name": "Aarav Rao",
+    "department": "HR",
+    "salary_inr": 25500.0,
+    "client_id": "CL019",
+    "joining_date": "2024-09-03",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0208",
+    "name": "Vihaan Das",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL003",
+    "joining_date": "2022-09-29",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.9
+  },
+  {
+    "employee_id": "EMP0209",
+    "name": "Kavya Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL009",
+    "joining_date": "2022-09-06",
+    "employment_status": "Inactive",
+    "attendance_pct": 96.4
+  },
+  {
+    "employee_id": "EMP0210",
+    "name": "Isha Malhotra",
+    "department": "HR",
+    "salary_inr": 24500.0,
+    "client_id": "CL004",
+    "joining_date": "2024-04-13",
+    "employment_status": "Active",
+    "attendance_pct": 97.6
+  },
+  {
+    "employee_id": "EMP0211",
+    "name": "Rohit Patel",
+    "department": "HR",
+    "salary_inr": 27500.0,
+    "client_id": "CL013",
+    "joining_date": "2024-08-16",
+    "employment_status": "Active",
+    "attendance_pct": 96.6
+  },
+  {
+    "employee_id": "EMP0212",
+    "name": "Rohit Sharma",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL016",
+    "joining_date": "2020-05-30",
+    "employment_status": "Active",
+    "attendance_pct": 82.1
+  },
+  {
+    "employee_id": "EMP0213",
+    "name": "Priya Mehta",
+    "department": "Recruitment",
+    "salary_inr": 23000.0,
+    "client_id": "CL019",
+    "joining_date": "2021-08-08",
+    "employment_status": "Active",
+    "attendance_pct": 94.4
+  },
+  {
+    "employee_id": "EMP0214",
+    "name": "Reyansh Kapoor",
+    "department": "HR",
+    "salary_inr": 30000.0,
+    "client_id": "CL017",
+    "joining_date": "2022-07-09",
+    "employment_status": "Active",
+    "attendance_pct": 93.1
+  },
+  {
+    "employee_id": "EMP0215",
+    "name": "Vivaan Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL023",
+    "joining_date": "2023-06-11",
+    "employment_status": "Active",
+    "attendance_pct": 87.9
+  },
+  {
+    "employee_id": "EMP0216",
+    "name": "Priya Patel",
+    "department": "Operations",
+    "salary_inr": 28000.0,
+    "client_id": "CL007",
+    "joining_date": "2019-09-23",
+    "employment_status": "Active",
+    "attendance_pct": 96.2
+  },
+  {
+    "employee_id": "EMP0217",
+    "name": "Karan Singh",
+    "department": "HR",
+    "salary_inr": 28000.0,
+    "client_id": "CL001",
+    "joining_date": "2021-04-02",
+    "employment_status": "Active",
+    "attendance_pct": 96.2
+  },
+  {
+    "employee_id": "EMP0218",
+    "name": "Anaya Malhotra",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL024",
+    "joining_date": "2023-11-10",
+    "employment_status": "Active",
+    "attendance_pct": 90.0
+  },
+  {
+    "employee_id": "EMP0219",
+    "name": "Anaya Gupta",
+    "department": "Recruitment",
+    "salary_inr": 29000.0,
+    "client_id": "CL015",
+    "joining_date": "2023-01-27",
+    "employment_status": "Active",
+    "attendance_pct": 89.0
+  },
+  {
+    "employee_id": "EMP0220",
+    "name": "Diya Mehta",
+    "department": "Housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL006",
+    "joining_date": "2022-01-21",
+    "employment_status": "On Leave",
+    "attendance_pct": 92.7
+  },
+  {
+    "employee_id": "EMP0221",
+    "name": "Meera Khan",
+    "department": "HR",
+    "salary_inr": 27000.0,
+    "client_id": "CL007",
+    "joining_date": "2022-04-01",
+    "employment_status": "On Leave",
+    "attendance_pct": 98.5
+  },
+  {
+    "employee_id": "EMP0222",
+    "name": "Arjun Rao",
+    "department": "Security",
+    "salary_inr": null,
+    "client_id": "CL025",
+    "joining_date": "2020-09-30",
+    "employment_status": "Inactive",
+    "attendance_pct": 82.7
+  },
+  {
+    "employee_id": "EMP0223",
+    "name": "Karan Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL022",
+    "joining_date": "2024-02-23",
+    "employment_status": "Active",
+    "attendance_pct": 97.4
+  },
+  {
+    "employee_id": "EMP0224",
+    "name": "Priya Patel",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL025",
+    "joining_date": "2025-04-02",
+    "employment_status": "Active",
+    "attendance_pct": 92.5
+  },
+  {
+    "employee_id": "EMP0225",
+    "name": "Meera Joshi",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL023",
+    "joining_date": "2019-12-23",
+    "employment_status": "On Leave",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0226",
+    "name": "Diya Gupta",
+    "department": "Recruitment",
+    "salary_inr": 26500.0,
+    "client_id": "CL018",
+    "joining_date": "2019-01-12",
+    "employment_status": "Active",
+    "attendance_pct": 83.8
+  },
+  {
+    "employee_id": "EMP0227",
+    "name": "Aanya Gupta",
+    "department": "Recruitment",
+    "salary_inr": 23500.0,
+    "client_id": "CL004",
+    "joining_date": "2019-08-13",
+    "employment_status": "Active",
+    "attendance_pct": 99.8
+  },
+  {
+    "employee_id": "EMP0228",
+    "name": "Simran Gupta",
+    "department": "housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL013",
+    "joining_date": "2019-11-23",
+    "employment_status": "Active",
+    "attendance_pct": 96.6
+  },
+  {
+    "employee_id": "EMP0229",
+    "name": "Rahul Kapoor",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL015",
+    "joining_date": "2024-12-21",
+    "employment_status": "Active",
+    "attendance_pct": 98.1
+  },
+  {
+    "employee_id": "EMP0230",
+    "name": "Simran Das",
+    "department": "Recruitment",
+    "salary_inr": 24500.0,
+    "client_id": "CL010",
+    "joining_date": "2019-06-04",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0231",
+    "name": "Karan Rao",
+    "department": "Admin",
+    "salary_inr": 25500.0,
+    "client_id": "CL014",
+    "joining_date": "2024-10-08",
+    "employment_status": "Inactive",
+    "attendance_pct": 86.3
+  },
+  {
+    "employee_id": "EMP0232",
+    "name": "Vivaan Mehta",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL022",
+    "joining_date": "2019-09-20",
+    "employment_status": "On Leave",
+    "attendance_pct": 81.9
+  },
+  {
+    "employee_id": "EMP0233",
+    "name": "Kavya Rao",
+    "department": "Recruitment",
+    "salary_inr": 23000.0,
+    "client_id": "CL002",
+    "joining_date": "2024-04-18",
+    "employment_status": "Active",
+    "attendance_pct": 98.5
+  },
+  {
+    "employee_id": "EMP0234",
+    "name": "Anaya Malhotra",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL007",
+    "joining_date": "2019-11-22",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0235",
+    "name": "Priya Singh",
+    "department": "Operations",
+    "salary_inr": 28000.0,
+    "client_id": "CL015",
+    "joining_date": "2023-08-14",
+    "employment_status": "Active",
+    "attendance_pct": 81.7
+  },
+  {
+    "employee_id": "EMP0236",
+    "name": "Kavya Verma",
+    "department": "Admin",
+    "salary_inr": 21500.0,
+    "client_id": "CL020",
+    "joining_date": "2025-05-23",
+    "employment_status": "Active",
+    "attendance_pct": 87.1
+  },
+  {
+    "employee_id": "EMP0237",
+    "name": "Amit Patel",
+    "department": "Operations",
+    "salary_inr": 26500.0,
+    "client_id": "CL003",
+    "joining_date": "2021-11-28",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0238",
+    "name": "Kavya Rao",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL008",
+    "joining_date": "2020-06-11",
+    "employment_status": "Active",
+    "attendance_pct": 98.7
+  },
+  {
+    "employee_id": "EMP0239",
+    "name": "Neha Khan",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL010",
+    "joining_date": "2021-06-30",
+    "employment_status": "Active",
+    "attendance_pct": 85.0
+  },
+  {
+    "employee_id": "EMP0240",
+    "name": "Amit Mehta",
+    "department": "Recruitment",
+    "salary_inr": 26500.0,
+    "client_id": "CL023",
+    "joining_date": "2019-11-07",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0241",
+    "name": "Diya Rao",
+    "department": "HR",
+    "salary_inr": 25000.0,
+    "client_id": "CL002",
+    "joining_date": "2019-10-29",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.2
+  },
+  {
+    "employee_id": "EMP0242",
+    "name": "Vivaan Verma",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL018",
+    "joining_date": "2020-09-28",
+    "employment_status": "Active",
+    "attendance_pct": 94.9
+  },
+  {
+    "employee_id": "EMP0243",
+    "name": "Rohit Patel",
+    "department": "Admin",
+    "salary_inr": 17000.0,
+    "client_id": "CL005",
+    "joining_date": "2024-03-04",
+    "employment_status": "Active",
+    "attendance_pct": 88.7
+  },
+  {
+    "employee_id": "EMP0244",
+    "name": "Neha Sharma",
+    "department": "Recruitment",
+    "salary_inr": 21500.0,
+    "client_id": "CL019",
+    "joining_date": "2024-08-29",
+    "employment_status": "Active",
+    "attendance_pct": 83.4
+  },
+  {
+    "employee_id": "EMP0245",
+    "name": "Diya Gupta",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL015",
+    "joining_date": "2019-04-18",
+    "employment_status": "Active",
+    "attendance_pct": 93.0
+  },
+  {
+    "employee_id": "EMP0246",
+    "name": "Neha Khan",
+    "department": "Housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL023",
+    "joining_date": "2023-06-07",
+    "employment_status": "Inactive",
+    "attendance_pct": 95.2
+  },
+  {
+    "employee_id": "EMP0247",
+    "name": "Isha Khan",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL011",
+    "joining_date": "2022-09-19",
+    "employment_status": "Active",
+    "attendance_pct": 83.1
+  },
+  {
+    "employee_id": "EMP0248",
+    "name": "Simran Khan",
+    "department": "Payroll",
+    "salary_inr": 20500.0,
+    "client_id": "CL022",
+    "joining_date": "2023-06-05",
+    "employment_status": "Active",
+    "attendance_pct": 86.7
+  },
+  {
+    "employee_id": "EMP0249",
+    "name": "Vihaan Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL020",
+    "joining_date": "2025-07-16",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0250",
+    "name": "Aarav Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL002",
+    "joining_date": "2021-05-21",
+    "employment_status": "Active",
+    "attendance_pct": 89.0
+  },
+  {
+    "employee_id": "EMP0251",
+    "name": "Vihaan Kapoor",
+    "department": "HR",
+    "salary_inr": 29000.0,
+    "client_id": "CL018",
+    "joining_date": "2025-02-01",
+    "employment_status": "Active",
+    "attendance_pct": 87.9
+  },
+  {
+    "employee_id": "EMP0252",
+    "name": "Diya Malhotra",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL014",
+    "joining_date": "2024-01-18",
+    "employment_status": "Inactive",
+    "attendance_pct": 88.5
+  },
+  {
+    "employee_id": "EMP0253",
+    "name": "Isha Das",
+    "department": "Operations",
+    "salary_inr": 20500.0,
+    "client_id": "CL019",
+    "joining_date": "2021-03-12",
+    "employment_status": "Active",
+    "attendance_pct": 87.7
+  },
+  {
+    "employee_id": "EMP0254",
+    "name": "Aarav Sharma",
+    "department": "Security",
+    "salary_inr": 14000.0,
+    "client_id": "CL001",
+    "joining_date": "2021-03-21",
+    "employment_status": "Active",
+    "attendance_pct": 97.2
+  },
+  {
+    "employee_id": "EMP0255",
+    "name": "Riya Das",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL005",
+    "joining_date": "2025-09-15",
+    "employment_status": "Active",
+    "attendance_pct": 91.3
+  },
+  {
+    "employee_id": "EMP0256",
+    "name": "Aanya Das",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL010",
+    "joining_date": "2024-01-08",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0257",
+    "name": "Aarav Sharma",
+    "department": "Payroll",
+    "salary_inr": 24500.0,
+    "client_id": "CL013",
+    "joining_date": "2022-02-24",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.4
+  },
+  {
+    "employee_id": "EMP0258",
+    "name": "Rohit Mehta",
+    "department": "Admin",
+    "salary_inr": 24500.0,
+    "client_id": "CL020",
+    "joining_date": "2023-03-29",
+    "employment_status": "On Leave",
+    "attendance_pct": 97.8
+  },
+  {
+    "employee_id": "EMP0259",
+    "name": "Riya Sharma",
+    "department": "Admin",
+    "salary_inr": 22500.0,
+    "client_id": "CL006",
+    "joining_date": "2024-06-15",
+    "employment_status": "Active",
+    "attendance_pct": 96.2
+  },
+  {
+    "employee_id": "EMP0260",
+    "name": "Amit Das",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL021",
+    "joining_date": "2024-09-10",
+    "employment_status": "Active",
+    "attendance_pct": 94.4
+  },
+  {
+    "employee_id": "EMP0261",
+    "name": "Simran Gupta",
+    "department": "Recruitment",
+    "salary_inr": 20000.0,
+    "client_id": "CL016",
+    "joining_date": "2023-07-26",
+    "employment_status": "Active",
+    "attendance_pct": 83.9
+  },
+  {
+    "employee_id": "EMP0262",
+    "name": "Karan Verma",
+    "department": "Housekeeping",
+    "salary_inr": 19000.0,
+    "client_id": "CL016",
+    "joining_date": "2024-01-30",
+    "employment_status": "Active",
+    "attendance_pct": 90.6
+  },
+  {
+    "employee_id": "EMP0263",
+    "name": "Reyansh Patel",
+    "department": "Admin",
+    "salary_inr": 19000.0,
+    "client_id": "CL013",
+    "joining_date": "2022-02-11",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0264",
+    "name": "Kavya Singh",
+    "department": "Admin",
+    "salary_inr": 20000.0,
+    "client_id": "CL003",
+    "joining_date": "2022-09-18",
+    "employment_status": "Active",
+    "attendance_pct": 86.0
+  },
+  {
+    "employee_id": "EMP0265",
+    "name": "Riya Mehta",
+    "department": "HR",
+    "salary_inr": 33500.0,
+    "client_id": "CL007",
+    "joining_date": "2025-06-11",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0266",
+    "name": "Simran Joshi",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL011",
+    "joining_date": "2022-07-14",
+    "employment_status": "Active",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0267",
+    "name": "Meera Das",
+    "department": "Housekeeping",
+    "salary_inr": 17000.0,
+    "client_id": "CL015",
+    "joining_date": "2022-05-09",
+    "employment_status": "Active",
+    "attendance_pct": 99.2
+  },
+  {
+    "employee_id": "EMP0268",
+    "name": "Aarav Malhotra",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL021",
+    "joining_date": "2020-12-07",
+    "employment_status": "Active",
+    "attendance_pct": 80.5
+  },
+  {
+    "employee_id": "EMP0269",
+    "name": "Riya Mehta",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL022",
+    "joining_date": "2020-09-19",
+    "employment_status": "Active",
+    "attendance_pct": 83.7
+  },
+  {
+    "employee_id": "EMP0270",
+    "name": "Aanya Rao",
+    "department": "Recruitment",
+    "salary_inr": 25000.0,
+    "client_id": "CL020",
+    "joining_date": "2019-07-18",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0271",
+    "name": "Aarav Rao",
+    "department": "Operations",
+    "salary_inr": 22500.0,
+    "client_id": "CL016",
+    "joining_date": "2020-01-14",
+    "employment_status": "Active",
+    "attendance_pct": 93.8
+  },
+  {
+    "employee_id": "EMP0272",
+    "name": "Amit Patel",
+    "department": "Admin",
+    "salary_inr": 23000.0,
+    "client_id": "CL003",
+    "joining_date": "2020-07-07",
+    "employment_status": "Active",
+    "attendance_pct": 99.3
+  },
+  {
+    "employee_id": "EMP0273",
+    "name": "Karan Patel",
+    "department": "Payroll",
+    "salary_inr": 28500.0,
+    "client_id": "CL015",
+    "joining_date": "2025-06-14",
+    "employment_status": "Active",
+    "attendance_pct": 84.4
+  },
+  {
+    "employee_id": "EMP0274",
+    "name": "Aditya Khan",
+    "department": "Recruitment",
+    "salary_inr": 28000.0,
+    "client_id": "CL009",
+    "joining_date": "2023-10-22",
+    "employment_status": "Active",
+    "attendance_pct": 85.9
+  },
+  {
+    "employee_id": "EMP0275",
+    "name": "Priya Malhotra",
+    "department": "Recruitment",
+    "salary_inr": 30500.0,
+    "client_id": "CL021",
+    "joining_date": "2022-08-14",
+    "employment_status": "Inactive",
+    "attendance_pct": 95.8
+  },
+  {
+    "employee_id": "EMP0276",
+    "name": "Meera Rao",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL012",
+    "joining_date": "2023-11-18",
+    "employment_status": "Active",
+    "attendance_pct": 97.5
+  },
+  {
+    "employee_id": "EMP0277",
+    "name": "Neha Singh",
+    "department": "Payroll",
+    "salary_inr": 24000.0,
+    "client_id": "CL008",
+    "joining_date": "2022-12-02",
+    "employment_status": "Active",
+    "attendance_pct": 88.6
+  },
+  {
+    "employee_id": "EMP0278",
+    "name": "Neha Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL001",
+    "joining_date": "2023-03-03",
+    "employment_status": "Active",
+    "attendance_pct": 97.3
+  },
+  {
+    "employee_id": "EMP0279",
+    "name": "Vivaan Singh",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL011",
+    "joining_date": "2021-08-21",
+    "employment_status": "Active",
+    "attendance_pct": 93.1
+  },
+  {
+    "employee_id": "EMP0280",
+    "name": "Neha Rao",
+    "department": "HR",
+    "salary_inr": 18500.0,
+    "client_id": "CL019",
+    "joining_date": "2020-10-19",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.2
+  },
+  {
+    "employee_id": "EMP0281",
+    "name": "Amit Malhotra",
+    "department": "Operations",
+    "salary_inr": 19000.0,
+    "client_id": "CL011",
+    "joining_date": "2025-06-24",
+    "employment_status": "Inactive",
+    "attendance_pct": 86.1
+  },
+  {
+    "employee_id": "EMP0282",
+    "name": "Anaya Singh",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL014",
+    "joining_date": "2019-11-06",
+    "employment_status": "Inactive",
+    "attendance_pct": 87.0
+  },
+  {
+    "employee_id": "EMP0283",
+    "name": "Aditya Khan",
+    "department": "Security",
+    "salary_inr": 13500.0,
+    "client_id": "CL021",
+    "joining_date": "2024-03-28",
+    "employment_status": "Inactive",
+    "attendance_pct": 87.7
+  },
+  {
+    "employee_id": "EMP0284",
+    "name": "Anaya Sharma",
+    "department": "Admin",
+    "salary_inr": 25500.0,
+    "client_id": "CL016",
+    "joining_date": "2023-08-22",
+    "employment_status": "Active",
+    "attendance_pct": 92.5
+  },
+  {
+    "employee_id": "EMP0285",
+    "name": "Priya Das",
+    "department": "Recruitment",
+    "salary_inr": null,
+    "client_id": "CL010",
+    "joining_date": "2020-08-30",
+    "employment_status": "Active",
+    "attendance_pct": 90.1
+  },
+  {
+    "employee_id": "EMP0286",
+    "name": "Karan Sharma",
+    "department": "Operations",
+    "salary_inr": 20500.0,
+    "client_id": "CL008",
+    "joining_date": "2021-03-21",
+    "employment_status": "Active",
+    "attendance_pct": 91.1
+  },
+  {
+    "employee_id": "EMP0287",
+    "name": "Rohit Joshi",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL015",
+    "joining_date": "2022-08-13",
+    "employment_status": "Active",
+    "attendance_pct": 97.2
+  },
+  {
+    "employee_id": "EMP0288",
+    "name": "Reyansh Joshi",
+    "department": "Admin",
+    "salary_inr": 22000.0,
+    "client_id": "CL019",
+    "joining_date": "2021-07-11",
+    "employment_status": "Active",
+    "attendance_pct": 91.4
+  },
+  {
+    "employee_id": "EMP0289",
+    "name": "Reyansh Sharma",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL011",
+    "joining_date": "2024-06-27",
+    "employment_status": "Active",
+    "attendance_pct": 81.1
+  },
+  {
+    "employee_id": "EMP0290",
+    "name": "Priya Kapoor",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL013",
+    "joining_date": "2023-05-02",
+    "employment_status": "Active",
+    "attendance_pct": 88.8
+  },
+  {
+    "employee_id": "EMP0291",
+    "name": "Meera Khan",
+    "department": "Payroll",
+    "salary_inr": 22000.0,
+    "client_id": "CL004",
+    "joining_date": "2021-09-07",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.1
+  },
+  {
+    "employee_id": "EMP0292",
+    "name": "Kavya Verma",
+    "department": "Payroll",
+    "salary_inr": 29500.0,
+    "client_id": "CL019",
+    "joining_date": "2023-12-14",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0293",
+    "name": "Amit Khan",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL016",
+    "joining_date": "2025-01-14",
+    "employment_status": "Active",
+    "attendance_pct": 89.1
+  },
+  {
+    "employee_id": "EMP0294",
+    "name": "Rohit Das",
+    "department": "Recruitment",
+    "salary_inr": 28500.0,
+    "client_id": "CL005",
+    "joining_date": "2025-06-26",
+    "employment_status": "Active",
+    "attendance_pct": 72.5
+  },
+  {
+    "employee_id": "EMP0295",
+    "name": "Anaya Verma",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL020",
+    "joining_date": "2024-01-15",
+    "employment_status": "Active",
+    "attendance_pct": 90.2
+  },
+  {
+    "employee_id": "EMP0296",
+    "name": "Priya Sharma",
+    "department": "Operations",
+    "salary_inr": 28000.0,
+    "client_id": "CL005",
+    "joining_date": "2019-01-01",
+    "employment_status": "Active",
+    "attendance_pct": 81.5
+  },
+  {
+    "employee_id": "EMP0297",
+    "name": "Rohit Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL025",
+    "joining_date": "2019-11-01",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0298",
+    "name": "Reyansh Rao",
+    "department": "Admin",
+    "salary_inr": 22000.0,
+    "client_id": "CL015",
+    "joining_date": "2023-09-09",
+    "employment_status": "Active",
+    "attendance_pct": 120.0
+  },
+  {
+    "employee_id": "EMP0299",
+    "name": "Aanya Khan",
+    "department": "Payroll",
+    "salary_inr": 32500.0,
+    "client_id": "CL017",
+    "joining_date": "2020-01-19",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0300",
+    "name": "Arjun Rao",
+    "department": "Housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL010",
+    "joining_date": "2024-08-14",
+    "employment_status": "On Leave",
+    "attendance_pct": 89.5
+  },
+  {
+    "employee_id": "EMP0301",
+    "name": "Aditya Gupta",
+    "department": "HR",
+    "salary_inr": 27500.0,
+    "client_id": "CL006",
+    "joining_date": "2025-09-27",
+    "employment_status": "Inactive",
+    "attendance_pct": 120.0
+  },
+  {
+    "employee_id": "EMP0302",
+    "name": "Reyansh Gupta",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL009",
+    "joining_date": "2020-01-07",
+    "employment_status": "Active",
+    "attendance_pct": 86.8
+  },
+  {
+    "employee_id": "EMP0303",
+    "name": "Reyansh Joshi",
+    "department": "Operations",
+    "salary_inr": 28000.0,
+    "client_id": "CL016",
+    "joining_date": "2025-07-17",
+    "employment_status": "Inactive",
+    "attendance_pct": 96.7
+  },
+  {
+    "employee_id": "EMP0304",
+    "name": "Riya Sharma",
+    "department": "Recruitment",
+    "salary_inr": 27500.0,
+    "client_id": "CL001",
+    "joining_date": "2025-05-05",
+    "employment_status": "Active",
+    "attendance_pct": 94.7
+  },
+  {
+    "employee_id": "EMP0305",
+    "name": "Aditya Verma",
+    "department": "HR",
+    "salary_inr": 31500.0,
+    "client_id": "CL021",
+    "joining_date": "2023-04-03",
+    "employment_status": "Active",
+    "attendance_pct": 94.6
+  },
+  {
+    "employee_id": "EMP0306",
+    "name": "Meera Joshi",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL005",
+    "joining_date": "2019-08-23",
+    "employment_status": "Active",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0307",
+    "name": "Vivaan Khan",
+    "department": "HR",
+    "salary_inr": 26500.0,
+    "client_id": "CL005",
+    "joining_date": "2023-03-31",
+    "employment_status": "On Leave",
+    "attendance_pct": 81.3
+  },
+  {
+    "employee_id": "EMP0308",
+    "name": "Neha Singh",
+    "department": "Admin",
+    "salary_inr": 25500.0,
+    "client_id": "CL010",
+    "joining_date": "2021-05-07",
+    "employment_status": "On Leave",
+    "attendance_pct": 97.7
+  },
+  {
+    "employee_id": "EMP0309",
+    "name": "Amit Khan",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL005",
+    "joining_date": "2020-10-13",
+    "employment_status": "Active",
+    "attendance_pct": 87.8
+  },
+  {
+    "employee_id": "EMP0310",
+    "name": "Aanya Patel",
+    "department": "HR",
+    "salary_inr": 30500.0,
+    "client_id": "CL003",
+    "joining_date": "2021-05-31",
+    "employment_status": "Active",
+    "attendance_pct": 81.1
+  },
+  {
+    "employee_id": "EMP0311",
+    "name": "Arjun Gupta",
+    "department": "Operations",
+    "salary_inr": 29500.0,
+    "client_id": "CL020",
+    "joining_date": "2023-05-17",
+    "employment_status": "Active",
+    "attendance_pct": 94.8
+  },
+  {
+    "employee_id": "EMP0312",
+    "name": "Neha Singh",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL002",
+    "joining_date": "2023-07-01",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.6
+  },
+  {
+    "employee_id": "EMP0313",
+    "name": "Vivaan Verma",
+    "department": "Recruitment",
+    "salary_inr": 25000.0,
+    "client_id": "CL024",
+    "joining_date": "2020-10-23",
+    "employment_status": "On Leave",
+    "attendance_pct": 85.4
+  },
+  {
+    "employee_id": "EMP0314",
+    "name": "Aanya Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL024",
+    "joining_date": "2019-08-04",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.2
+  },
+  {
+    "employee_id": "EMP0315",
+    "name": "Aarav Malhotra",
+    "department": "HR",
+    "salary_inr": 20000.0,
+    "client_id": "CL004",
+    "joining_date": "2024-09-13",
+    "employment_status": "Inactive",
+    "attendance_pct": 86.1
+  },
+  {
+    "employee_id": "EMP0316",
+    "name": "Reyansh Singh",
+    "department": "Recruitment",
+    "salary_inr": 19500.0,
+    "client_id": "CL021",
+    "joining_date": "2023-05-11",
+    "employment_status": "Active",
+    "attendance_pct": 88.8
+  },
+  {
+    "employee_id": "EMP0317",
+    "name": "Arjun Kapoor",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL020",
+    "joining_date": "2023-04-30",
+    "employment_status": "Active",
+    "attendance_pct": 96.8
+  },
+  {
+    "employee_id": "EMP0318",
+    "name": "Diya Rao",
+    "department": "Admin",
+    "salary_inr": 17000.0,
+    "client_id": "CL024",
+    "joining_date": "2023-12-31",
+    "employment_status": "Active",
+    "attendance_pct": 95.2
+  },
+  {
+    "employee_id": "EMP0319",
+    "name": "Kavya Joshi",
+    "department": "HR",
+    "salary_inr": 29500.0,
+    "client_id": "CL006",
+    "joining_date": "2024-10-27",
+    "employment_status": "Active",
+    "attendance_pct": 85.9
+  },
+  {
+    "employee_id": "EMP0320",
+    "name": "Rohit Verma",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL004",
+    "joining_date": "2024-06-15",
+    "employment_status": "Active",
+    "attendance_pct": 81.7
+  },
+  {
+    "employee_id": "EMP0321",
+    "name": "Isha Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL004",
+    "joining_date": "2023-05-04",
+    "employment_status": "Inactive",
+    "attendance_pct": 94.5
+  },
+  {
+    "employee_id": "EMP0322",
+    "name": "Vihaan Mehta",
+    "department": "Operations",
+    "salary_inr": 24500.0,
+    "client_id": "CL014",
+    "joining_date": "2023-12-17",
+    "employment_status": "Active",
+    "attendance_pct": 120.0
+  },
+  {
+    "employee_id": "EMP0323",
+    "name": "Kavya Sharma",
+    "department": "Payroll",
+    "salary_inr": 24000.0,
+    "client_id": "CL011",
+    "joining_date": "2022-07-08",
+    "employment_status": "Inactive",
+    "attendance_pct": 94.9
+  },
+  {
+    "employee_id": "EMP0324",
+    "name": "Karan Kapoor",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL017",
+    "joining_date": "2019-02-01",
+    "employment_status": "Inactive",
+    "attendance_pct": 95.1
+  },
+  {
+    "employee_id": "EMP0325",
+    "name": "Aanya Kapoor",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL008",
+    "joining_date": "2025-07-20",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.0
+  },
+  {
+    "employee_id": "EMP0326",
+    "name": "Riya Rao",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL012",
+    "joining_date": "2023-01-26",
+    "employment_status": "Active",
+    "attendance_pct": 94.6
+  },
+  {
+    "employee_id": "EMP0327",
+    "name": "Rohit Singh",
+    "department": "Admin",
+    "salary_inr": 26500.0,
+    "client_id": "CL012",
+    "joining_date": "2022-02-17",
+    "employment_status": "On Leave",
+    "attendance_pct": 95.5
+  },
+  {
+    "employee_id": "EMP0328",
+    "name": "Diya Patel",
+    "department": "payroll",
+    "salary_inr": 26000.0,
+    "client_id": "CL022",
+    "joining_date": "2019-03-05",
+    "employment_status": "On Leave",
+    "attendance_pct": 87.5
+  },
+  {
+    "employee_id": "EMP0329",
+    "name": "Diya Joshi",
+    "department": "Operations",
+    "salary_inr": 21500.0,
+    "client_id": "CL016",
+    "joining_date": "2021-03-13",
+    "employment_status": "Active",
+    "attendance_pct": 89.8
+  },
+  {
+    "employee_id": "EMP0330",
+    "name": "Karan Mehta",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL020",
+    "joining_date": "2021-12-25",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0331",
+    "name": "Isha Malhotra",
+    "department": "Payroll",
+    "salary_inr": 25500.0,
+    "client_id": "CL005",
+    "joining_date": "2021-02-25",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.9
+  },
+  {
+    "employee_id": "EMP0332",
+    "name": "Aarav Khan",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL009",
+    "joining_date": "2022-12-21",
+    "employment_status": "Active",
+    "attendance_pct": 98.9
+  },
+  {
+    "employee_id": "EMP0333",
+    "name": "Riya Verma",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL010",
+    "joining_date": "2021-04-12",
+    "employment_status": "Active",
+    "attendance_pct": 87.7
+  },
+  {
+    "employee_id": "EMP0334",
+    "name": "Amit Sharma",
+    "department": "operations",
+    "salary_inr": 29500.0,
+    "client_id": "CL016",
+    "joining_date": "2021-03-25",
+    "employment_status": "Inactive",
+    "attendance_pct": 85.7
+  },
+  {
+    "employee_id": "EMP0335",
+    "name": "Rahul Gupta",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL019",
+    "joining_date": "2025-10-16",
+    "employment_status": "Active",
+    "attendance_pct": 85.8
+  },
+  {
+    "employee_id": "EMP0336",
+    "name": "Aanya Patel",
+    "department": "HR",
+    "salary_inr": 36000.0,
+    "client_id": "CL004",
+    "joining_date": "2024-12-09",
+    "employment_status": "Active",
+    "attendance_pct": 88.5
+  },
+  {
+    "employee_id": "EMP0337",
+    "name": "Isha Das",
+    "department": "Admin",
+    "salary_inr": 14000.0,
+    "client_id": "CL002",
+    "joining_date": "2019-12-06",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0338",
+    "name": "Kavya Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL010",
+    "joining_date": "2024-12-04",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0339",
+    "name": "Kavya Verma",
+    "department": "Operations",
+    "salary_inr": 22500.0,
+    "client_id": "CL022",
+    "joining_date": "2025-10-05",
+    "employment_status": "Active",
+    "attendance_pct": 89.6
+  },
+  {
+    "employee_id": "EMP0340",
+    "name": "Reyansh Verma",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL002",
+    "joining_date": "2021-08-10",
+    "employment_status": "Active",
+    "attendance_pct": 90.2
+  },
+  {
+    "employee_id": "EMP0341",
+    "name": "Aarav Joshi",
+    "department": "Recruitment",
+    "salary_inr": 24500.0,
+    "client_id": "CL013",
+    "joining_date": "2023-11-20",
+    "employment_status": "Active",
+    "attendance_pct": 97.3
+  },
+  {
+    "employee_id": "EMP0342",
+    "name": "Kavya Gupta",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL015",
+    "joining_date": "2022-04-19",
+    "employment_status": "Active",
+    "attendance_pct": 83.2
+  },
+  {
+    "employee_id": "EMP0343",
+    "name": "Karan Patel",
+    "department": "Operations",
+    "salary_inr": 21000.0,
+    "client_id": "CL006",
+    "joining_date": "2022-12-31",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0344",
+    "name": "Aanya Das",
+    "department": "Operations",
+    "salary_inr": 30000.0,
+    "client_id": "CL004",
+    "joining_date": "2024-04-15",
+    "employment_status": "Inactive",
+    "attendance_pct": 99.4
+  },
+  {
+    "employee_id": "EMP0345",
+    "name": "Aditya Sharma",
+    "department": "Recruitment",
+    "salary_inr": 27000.0,
+    "client_id": "CL025",
+    "joining_date": "2020-12-21",
+    "employment_status": "Active",
+    "attendance_pct": 97.5
+  },
+  {
+    "employee_id": "EMP0346",
+    "name": "Amit Patel",
+    "department": "Payroll",
+    "salary_inr": null,
+    "client_id": "CL004",
+    "joining_date": "2023-10-07",
+    "employment_status": "Active",
+    "attendance_pct": 86.1
+  },
+  {
+    "employee_id": "EMP0347",
+    "name": "Vivaan Sharma",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL017",
+    "joining_date": "2020-09-09",
+    "employment_status": "On Leave",
+    "attendance_pct": 85.6
+  },
+  {
+    "employee_id": "EMP0348",
+    "name": "Vivaan Malhotra",
+    "department": "Operations",
+    "salary_inr": 26000.0,
+    "client_id": "CL024",
+    "joining_date": "2019-02-23",
+    "employment_status": "Active",
+    "attendance_pct": 92.8
+  },
+  {
+    "employee_id": "EMP0349",
+    "name": "Diya Singh",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL009",
+    "joining_date": "2022-03-06",
+    "employment_status": "Active",
+    "attendance_pct": 86.2
+  },
+  {
+    "employee_id": "EMP0350",
+    "name": "Reyansh Rao",
+    "department": "Admin",
+    "salary_inr": 21000.0,
+    "client_id": "CL020",
+    "joining_date": "2020-10-26",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.4
+  },
+  {
+    "employee_id": "EMP0351",
+    "name": "Aanya Das",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL017",
+    "joining_date": "2020-10-19",
+    "employment_status": "Active",
+    "attendance_pct": 94.4
+  },
+  {
+    "employee_id": "EMP0352",
+    "name": "Rohit Patel",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL011",
+    "joining_date": "2023-11-12",
+    "employment_status": "Active",
+    "attendance_pct": 91.3
+  },
+  {
+    "employee_id": "EMP0353",
+    "name": "Aarav Rao",
+    "department": "Operations",
+    "salary_inr": 26000.0,
+    "client_id": "CL003",
+    "joining_date": "2023-02-15",
+    "employment_status": "Active",
+    "attendance_pct": 93.3
+  },
+  {
+    "employee_id": "EMP0354",
+    "name": "Vivaan Singh",
+    "department": "Operations",
+    "salary_inr": 22500.0,
+    "client_id": "CL021",
+    "joining_date": "2020-03-07",
+    "employment_status": "Inactive",
+    "attendance_pct": 87.0
+  },
+  {
+    "employee_id": "EMP0355",
+    "name": "Aditya Singh",
+    "department": "Operations",
+    "salary_inr": 23500.0,
+    "client_id": "CL007",
+    "joining_date": "2019-02-08",
+    "employment_status": "Active",
+    "attendance_pct": 120.0
+  },
+  {
+    "employee_id": "EMP0356",
+    "name": "Karan Mehta",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL025",
+    "joining_date": "2019-03-30",
+    "employment_status": "Inactive",
+    "attendance_pct": 89.0
+  },
+  {
+    "employee_id": "EMP0357",
+    "name": "Rohit Patel",
+    "department": "Operations",
+    "salary_inr": 25500.0,
+    "client_id": "CL006",
+    "joining_date": "2022-04-16",
+    "employment_status": "On Leave",
+    "attendance_pct": 89.9
+  },
+  {
+    "employee_id": "EMP0358",
+    "name": "Neha Sharma",
+    "department": "Recruitment",
+    "salary_inr": 22500.0,
+    "client_id": "CL019",
+    "joining_date": "2021-09-09",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0359",
+    "name": "Anaya Mehta",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL017",
+    "joining_date": "2022-03-14",
+    "employment_status": "Active",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0360",
+    "name": "Arjun Patel",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL003",
+    "joining_date": "2019-03-15",
+    "employment_status": "Active",
+    "attendance_pct": 86.3
+  },
+  {
+    "employee_id": "EMP0361",
+    "name": "Neha Verma",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL003",
+    "joining_date": "2021-08-17",
+    "employment_status": "Inactive",
+    "attendance_pct": 97.6
+  },
+  {
+    "employee_id": "EMP0362",
+    "name": "Neha Verma",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL008",
+    "joining_date": "2019-12-06",
+    "employment_status": "Active",
+    "attendance_pct": 90.6
+  },
+  {
+    "employee_id": "EMP0363",
+    "name": "Riya Kapoor",
+    "department": "Admin",
+    "salary_inr": 18000.0,
+    "client_id": "CL002",
+    "joining_date": "2025-07-19",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0364",
+    "name": "Amit Rao",
+    "department": "Housekeeping",
+    "salary_inr": 13000.0,
+    "client_id": "CL019",
+    "joining_date": "2025-07-12",
+    "employment_status": "Active",
+    "attendance_pct": 98.1
+  },
+  {
+    "employee_id": "EMP0365",
+    "name": "Kavya Joshi",
+    "department": "Security",
+    "salary_inr": 16000.0,
+    "client_id": "CL025",
+    "joining_date": "2021-03-27",
+    "employment_status": "Inactive",
+    "attendance_pct": 88.6
+  },
+  {
+    "employee_id": "EMP0366",
+    "name": "Reyansh Khan",
+    "department": "Security",
+    "salary_inr": 21000.0,
+    "client_id": "CL025",
+    "joining_date": "2019-02-27",
+    "employment_status": "Active",
+    "attendance_pct": 91.5
+  },
+  {
+    "employee_id": "EMP0367",
+    "name": "Meera Mehta",
+    "department": "Security",
+    "salary_inr": 18000.0,
+    "client_id": "CL022",
+    "joining_date": "2021-02-25",
+    "employment_status": "Inactive",
+    "attendance_pct": 82.2
+  },
+  {
+    "employee_id": "EMP0368",
+    "name": "Meera Singh",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL015",
+    "joining_date": "2020-04-26",
+    "employment_status": "Active",
+    "attendance_pct": 89.7
+  },
+  {
+    "employee_id": "EMP0369",
+    "name": "Neha Singh",
+    "department": "Security",
+    "salary_inr": 21000.0,
+    "client_id": "CL023",
+    "joining_date": "2020-11-04",
+    "employment_status": "Active",
+    "attendance_pct": 82.3
+  },
+  {
+    "employee_id": "EMP0370",
+    "name": "Aditya Sharma",
+    "department": "Admin",
+    "salary_inr": 23500.0,
+    "client_id": "CL015",
+    "joining_date": "2023-11-25",
+    "employment_status": "Active",
+    "attendance_pct": 92.9
+  },
+  {
+    "employee_id": "EMP0371",
+    "name": "Vihaan Malhotra",
+    "department": "Operations",
+    "salary_inr": 23500.0,
+    "client_id": "CL005",
+    "joining_date": "2024-11-05",
+    "employment_status": "Active",
+    "attendance_pct": 92.6
+  },
+  {
+    "employee_id": "EMP0372",
+    "name": "Arjun Khan",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL006",
+    "joining_date": "2020-10-22",
+    "employment_status": "On Leave",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0373",
+    "name": "Isha Gupta",
+    "department": "Recruitment",
+    "salary_inr": 25000.0,
+    "client_id": "CL022",
+    "joining_date": "2020-12-07",
+    "employment_status": "Active",
+    "attendance_pct": 96.1
+  },
+  {
+    "employee_id": "EMP0374",
+    "name": "Rohit Singh",
+    "department": "Payroll",
+    "salary_inr": 34500.0,
+    "client_id": "CL014",
+    "joining_date": "2022-12-13",
+    "employment_status": "Active",
+    "attendance_pct": 93.6
+  },
+  {
+    "employee_id": "EMP0375",
+    "name": "Rohit Patel",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL024",
+    "joining_date": "2024-10-28",
+    "employment_status": "Inactive",
+    "attendance_pct": 82.8
+  },
+  {
+    "employee_id": "EMP0376",
+    "name": "Diya Singh",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL013",
+    "joining_date": "2024-01-23",
+    "employment_status": "Active",
+    "attendance_pct": 98.9
+  },
+  {
+    "employee_id": "EMP0377",
+    "name": "Neha Sharma",
+    "department": "Housekeeping",
+    "salary_inr": 18000.0,
+    "client_id": "CL022",
+    "joining_date": "2019-07-08",
+    "employment_status": "Active",
+    "attendance_pct": 92.1
+  },
+  {
+    "employee_id": "EMP0378",
+    "name": "Meera Gupta",
+    "department": "Payroll",
+    "salary_inr": 23500.0,
+    "client_id": "CL014",
+    "joining_date": "2025-09-15",
+    "employment_status": "Active",
+    "attendance_pct": 85.9
+  },
+  {
+    "employee_id": "EMP0379",
+    "name": "Simran Das",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL014",
+    "joining_date": "2023-08-14",
+    "employment_status": "Active",
+    "attendance_pct": 99.8
+  },
+  {
+    "employee_id": "EMP0380",
+    "name": "Aditya Mehta",
+    "department": "HR",
+    "salary_inr": 27500.0,
+    "client_id": "CL020",
+    "joining_date": "2020-12-30",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.9
+  },
+  {
+    "employee_id": "EMP0381",
+    "name": "Vihaan Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 17500.0,
+    "client_id": "CL024",
+    "joining_date": "2025-09-05",
+    "employment_status": "Active",
+    "attendance_pct": 95.4
+  },
+  {
+    "employee_id": "EMP0382",
+    "name": "Anaya Das",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL017",
+    "joining_date": "2020-01-15",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.6
+  },
+  {
+    "employee_id": "EMP0383",
+    "name": "Rahul Gupta",
+    "department": "Recruitment",
+    "salary_inr": 29000.0,
+    "client_id": "CL025",
+    "joining_date": "2024-02-21",
+    "employment_status": "Active",
+    "attendance_pct": 90.0
+  },
+  {
+    "employee_id": "EMP0384",
+    "name": "Anaya Khan",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL017",
+    "joining_date": "2023-09-01",
+    "employment_status": "Active",
+    "attendance_pct": 94.3
+  },
+  {
+    "employee_id": "EMP0385",
+    "name": "Kavya Patel",
+    "department": "security",
+    "salary_inr": 13000.0,
+    "client_id": "CL007",
+    "joining_date": "2025-04-20",
+    "employment_status": "Inactive",
+    "attendance_pct": 87.1
+  },
+  {
+    "employee_id": "EMP0386",
+    "name": "Simran Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL010",
+    "joining_date": "2023-08-03",
+    "employment_status": "Active",
+    "attendance_pct": 95.7
+  },
+  {
+    "employee_id": "EMP0387",
+    "name": "Meera Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL007",
+    "joining_date": "2023-11-17",
+    "employment_status": "Active",
+    "attendance_pct": 88.0
+  },
+  {
+    "employee_id": "EMP0388",
+    "name": "Karan Verma",
+    "department": "Operations",
+    "salary_inr": 22000.0,
+    "client_id": "CL002",
+    "joining_date": "2020-06-08",
+    "employment_status": "Active",
+    "attendance_pct": 92.2
+  },
+  {
+    "employee_id": "EMP0389",
+    "name": "Rahul Mehta",
+    "department": "HR",
+    "salary_inr": 29500.0,
+    "client_id": "CL009",
+    "joining_date": "2023-05-31",
+    "employment_status": "Active",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0390",
+    "name": "Aanya Malhotra",
+    "department": "Payroll",
+    "salary_inr": 16500.0,
+    "client_id": "CL023",
+    "joining_date": "2021-12-22",
+    "employment_status": "Active",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0391",
+    "name": "Arjun Patel",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL013",
+    "joining_date": "2019-01-04",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.8
+  },
+  {
+    "employee_id": "EMP0392",
+    "name": "Aanya Das",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL018",
+    "joining_date": "2024-01-04",
+    "employment_status": "Active",
+    "attendance_pct": 90.2
+  },
+  {
+    "employee_id": "EMP0393",
+    "name": "Anaya Mehta",
+    "department": "Recruitment",
+    "salary_inr": 23000.0,
+    "client_id": "CL004",
+    "joining_date": "2022-02-23",
+    "employment_status": "On Leave",
+    "attendance_pct": 86.5
+  },
+  {
+    "employee_id": "EMP0394",
+    "name": "Simran Sharma",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL008",
+    "joining_date": "2022-05-26",
+    "employment_status": "Active",
+    "attendance_pct": 83.1
+  },
+  {
+    "employee_id": "EMP0395",
+    "name": "Aarav Verma",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL009",
+    "joining_date": "2024-05-16",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0396",
+    "name": "Aanya Verma",
+    "department": "Operations",
+    "salary_inr": 21000.0,
+    "client_id": "CL010",
+    "joining_date": "2021-12-11",
+    "employment_status": "Active",
+    "attendance_pct": 98.8
+  },
+  {
+    "employee_id": "EMP0397",
+    "name": "Arjun Joshi",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL020",
+    "joining_date": "2019-07-11",
+    "employment_status": "Active",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0398",
+    "name": "Isha Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL024",
+    "joining_date": "2025-06-28",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.2
+  },
+  {
+    "employee_id": "EMP0399",
+    "name": "Amit Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL002",
+    "joining_date": "2024-07-06",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.6
+  },
+  {
+    "employee_id": "EMP0400",
+    "name": "Neha Verma",
+    "department": "Admin",
+    "salary_inr": 24000.0,
+    "client_id": "CL017",
+    "joining_date": "2022-08-10",
+    "employment_status": "Active",
+    "attendance_pct": 74.6
+  },
+  {
+    "employee_id": "EMP0401",
+    "name": "Vivaan Das",
+    "department": "Housekeeping",
+    "salary_inr": 18500.0,
+    "client_id": "CL016",
+    "joining_date": "2025-10-24",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.0
+  },
+  {
+    "employee_id": "EMP0402",
+    "name": "Meera Das",
+    "department": "Recruitment",
+    "salary_inr": 21000.0,
+    "client_id": "CL021",
+    "joining_date": "2025-09-11",
+    "employment_status": "Inactive",
+    "attendance_pct": 90.5
+  },
+  {
+    "employee_id": "EMP0403",
+    "name": "Reyansh Kapoor",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL006",
+    "joining_date": "2021-03-05",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0404",
+    "name": "Rohit Sharma",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL024",
+    "joining_date": "2020-06-26",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.9
+  },
+  {
+    "employee_id": "EMP0405",
+    "name": "Amit Verma",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL001",
+    "joining_date": "2022-09-21",
+    "employment_status": "On Leave",
+    "attendance_pct": 85.8
+  },
+  {
+    "employee_id": "EMP0406",
+    "name": "Reyansh Patel",
+    "department": "HR",
+    "salary_inr": 31500.0,
+    "client_id": "CL012",
+    "joining_date": "2021-07-03",
+    "employment_status": "Active",
+    "attendance_pct": 89.5
+  },
+  {
+    "employee_id": "EMP0407",
+    "name": "Meera Sharma",
+    "department": "Payroll",
+    "salary_inr": 30500.0,
+    "client_id": "CL025",
+    "joining_date": "2023-03-05",
+    "employment_status": "Active",
+    "attendance_pct": 95.9
+  },
+  {
+    "employee_id": "EMP0408",
+    "name": "Riya Khan",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL001",
+    "joining_date": "2024-02-02",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.4
+  },
+  {
+    "employee_id": "EMP0409",
+    "name": "Rahul Joshi",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL017",
+    "joining_date": "2021-08-18",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.2
+  },
+  {
+    "employee_id": "EMP0410",
+    "name": "Arjun Gupta",
+    "department": "HR",
+    "salary_inr": 26500.0,
+    "client_id": "CL006",
+    "joining_date": "2024-03-23",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0411",
+    "name": "Riya Patel",
+    "department": "HR",
+    "salary_inr": 29500.0,
+    "client_id": "CL021",
+    "joining_date": "2025-02-02",
+    "employment_status": "On Leave",
+    "attendance_pct": 88.9
+  },
+  {
+    "employee_id": "EMP0412",
+    "name": "Isha Patel",
+    "department": "Recruitment",
+    "salary_inr": 24000.0,
+    "client_id": "CL015",
+    "joining_date": "2025-06-08",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.5
+  },
+  {
+    "employee_id": "EMP0413",
+    "name": "Rohit Singh",
+    "department": "HR",
+    "salary_inr": 31000.0,
+    "client_id": "CL024",
+    "joining_date": "2019-09-18",
+    "employment_status": "Active",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0414",
+    "name": "Meera Malhotra",
+    "department": "HR",
+    "salary_inr": 31500.0,
+    "client_id": "CL021",
+    "joining_date": "2022-01-07",
+    "employment_status": "Active",
+    "attendance_pct": 97.2
+  },
+  {
+    "employee_id": "EMP0415",
+    "name": "Priya Kapoor",
+    "department": "HR",
+    "salary_inr": 29000.0,
+    "client_id": "CL018",
+    "joining_date": "2024-07-21",
+    "employment_status": "On Leave",
+    "attendance_pct": 96.8
+  },
+  {
+    "employee_id": "EMP0416",
+    "name": "Anaya Rao",
+    "department": "HR",
+    "salary_inr": 29500.0,
+    "client_id": "CL007",
+    "joining_date": "2019-09-25",
+    "employment_status": "Inactive",
+    "attendance_pct": 85.5
+  },
+  {
+    "employee_id": "EMP0417",
+    "name": "Simran Das",
+    "department": "Payroll",
+    "salary_inr": 27000.0,
+    "client_id": "CL023",
+    "joining_date": "2025-07-30",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.9
+  },
+  {
+    "employee_id": "EMP0418",
+    "name": "Vivaan Malhotra",
+    "department": "Recruitment",
+    "salary_inr": 22500.0,
+    "client_id": "CL012",
+    "joining_date": "2024-02-07",
+    "employment_status": "Active",
+    "attendance_pct": 90.6
+  },
+  {
+    "employee_id": "EMP0419",
+    "name": "Riya Mehta",
+    "department": "Security",
+    "salary_inr": 18000.0,
+    "client_id": "CL004",
+    "joining_date": "2021-07-26",
+    "employment_status": "Inactive",
+    "attendance_pct": 96.3
+  },
+  {
+    "employee_id": "EMP0420",
+    "name": "Rahul Mehta",
+    "department": "security",
+    "salary_inr": 20000.0,
+    "client_id": "CL009",
+    "joining_date": "2019-02-19",
+    "employment_status": "On Leave",
+    "attendance_pct": 86.4
+  },
+  {
+    "employee_id": "EMP0421",
+    "name": "Aanya Joshi",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL018",
+    "joining_date": "2019-09-14",
+    "employment_status": "Active",
+    "attendance_pct": 92.0
+  },
+  {
+    "employee_id": "EMP0422",
+    "name": "Vihaan Singh",
+    "department": "Payroll",
+    "salary_inr": 23000.0,
+    "client_id": "CL018",
+    "joining_date": "2019-06-23",
+    "employment_status": "Active",
+    "attendance_pct": 98.2
+  },
+  {
+    "employee_id": "EMP0423",
+    "name": "Aarav Sharma",
+    "department": "Payroll",
+    "salary_inr": 27500.0,
+    "client_id": "CL001",
+    "joining_date": "2021-12-08",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0424",
+    "name": "Simran Rao",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL021",
+    "joining_date": "2025-10-11",
+    "employment_status": "Active",
+    "attendance_pct": 87.7
+  },
+  {
+    "employee_id": "EMP0425",
+    "name": "Aditya Patel",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL018",
+    "joining_date": "2023-02-09",
+    "employment_status": "Active",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0426",
+    "name": "Neha Sharma",
+    "department": "Admin",
+    "salary_inr": 19500.0,
+    "client_id": "CL010",
+    "joining_date": "2022-03-04",
+    "employment_status": "Active",
+    "attendance_pct": 120.0
+  },
+  {
+    "employee_id": "EMP0427",
+    "name": "Priya Rao",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL017",
+    "joining_date": "2021-09-22",
+    "employment_status": "Active",
+    "attendance_pct": 96.0
+  },
+  {
+    "employee_id": "EMP0428",
+    "name": "Kavya Sharma",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL008",
+    "joining_date": "2021-11-10",
+    "employment_status": "Active",
+    "attendance_pct": 94.2
+  },
+  {
+    "employee_id": "EMP0429",
+    "name": "Anaya Khan",
+    "department": "Operations",
+    "salary_inr": 27000.0,
+    "client_id": "CL008",
+    "joining_date": "2024-02-08",
+    "employment_status": "Inactive",
+    "attendance_pct": 99.5
+  },
+  {
+    "employee_id": "EMP0430",
+    "name": "Priya Gupta",
+    "department": "Recruitment",
+    "salary_inr": 27000.0,
+    "client_id": "CL007",
+    "joining_date": "2023-07-15",
+    "employment_status": "Active",
+    "attendance_pct": 94.3
+  },
+  {
+    "employee_id": "EMP0431",
+    "name": "Amit Das",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL017",
+    "joining_date": "2023-11-18",
+    "employment_status": "On Leave",
+    "attendance_pct": 86.1
+  },
+  {
+    "employee_id": "EMP0432",
+    "name": "Riya Patel",
+    "department": "Admin",
+    "salary_inr": 25000.0,
+    "client_id": "CL025",
+    "joining_date": "2023-10-24",
+    "employment_status": "Active",
+    "attendance_pct": 86.9
+  },
+  {
+    "employee_id": "EMP0433",
+    "name": "Diya Mehta",
+    "department": "Payroll",
+    "salary_inr": 27500.0,
+    "client_id": "CL018",
+    "joining_date": "2021-04-25",
+    "employment_status": "Active",
+    "attendance_pct": 87.4
+  },
+  {
+    "employee_id": "EMP0434",
+    "name": "Isha Patel",
+    "department": "Housekeeping",
+    "salary_inr": 13000.0,
+    "client_id": "CL021",
+    "joining_date": "2024-10-11",
+    "employment_status": "Active",
+    "attendance_pct": 88.1
+  },
+  {
+    "employee_id": "EMP0435",
+    "name": "Aanya Verma",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL008",
+    "joining_date": "2022-03-21",
+    "employment_status": "On Leave",
+    "attendance_pct": 92.4
+  },
+  {
+    "employee_id": "EMP0436",
+    "name": "Rahul Rao",
+    "department": "Payroll",
+    "salary_inr": 29000.0,
+    "client_id": "CL024",
+    "joining_date": "2023-05-20",
+    "employment_status": "Active",
+    "attendance_pct": 95.2
+  },
+  {
+    "employee_id": "EMP0437",
+    "name": "Amit Singh",
+    "department": "Recruitment",
+    "salary_inr": 22500.0,
+    "client_id": "CL023",
+    "joining_date": "2022-10-24",
+    "employment_status": "Active",
+    "attendance_pct": 86.5
+  },
+  {
+    "employee_id": "EMP0438",
+    "name": "Vivaan Das",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL021",
+    "joining_date": "2025-06-29",
+    "employment_status": "On Leave",
+    "attendance_pct": 86.1
+  },
+  {
+    "employee_id": "EMP0439",
+    "name": "Isha Khan",
+    "department": "Admin",
+    "salary_inr": 25000.0,
+    "client_id": "CL017",
+    "joining_date": "2023-12-18",
+    "employment_status": "Active",
+    "attendance_pct": 95.8
+  },
+  {
+    "employee_id": "EMP0440",
+    "name": "Anaya Kapoor",
+    "department": "Security",
+    "salary_inr": 15000.0,
+    "client_id": "CL004",
+    "joining_date": "2024-06-12",
+    "employment_status": "Active",
+    "attendance_pct": 93.0
+  },
+  {
+    "employee_id": "EMP0441",
+    "name": "Neha Rao",
+    "department": "Recruitment",
+    "salary_inr": 26500.0,
+    "client_id": "CL017",
+    "joining_date": "2025-08-05",
+    "employment_status": "Active",
+    "attendance_pct": 98.1
+  },
+  {
+    "employee_id": "EMP0442",
+    "name": "Neha Das",
+    "department": "Housekeeping",
+    "salary_inr": 16000.0,
+    "client_id": "CL010",
+    "joining_date": "2019-05-04",
+    "employment_status": "Active",
+    "attendance_pct": 97.4
+  },
+  {
+    "employee_id": "EMP0443",
+    "name": "Priya Gupta",
+    "department": "Admin",
+    "salary_inr": 20500.0,
+    "client_id": "CL006",
+    "joining_date": "2025-09-12",
+    "employment_status": "On Leave",
+    "attendance_pct": 97.8
+  },
+  {
+    "employee_id": "EMP0444",
+    "name": "Simran Das",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL023",
+    "joining_date": "2020-09-05",
+    "employment_status": "Active",
+    "attendance_pct": 81.7
+  },
+  {
+    "employee_id": "EMP0445",
+    "name": "Aarav Khan",
+    "department": "HR",
+    "salary_inr": 34500.0,
+    "client_id": "CL006",
+    "joining_date": "2022-05-26",
+    "employment_status": "Active",
+    "attendance_pct": 80.0
+  },
+  {
+    "employee_id": "EMP0446",
+    "name": "Simran Rao",
+    "department": "Admin",
+    "salary_inr": 20500.0,
+    "client_id": "CL019",
+    "joining_date": "2023-07-26",
+    "employment_status": "Active",
+    "attendance_pct": 96.1
+  },
+  {
+    "employee_id": "EMP0447",
+    "name": "Riya Sharma",
+    "department": "Operations",
+    "salary_inr": 25500.0,
+    "client_id": "CL011",
+    "joining_date": "2022-12-15",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0448",
+    "name": "Anaya Sharma",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL006",
+    "joining_date": "2024-02-23",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0449",
+    "name": "Vivaan Mehta",
+    "department": "Security",
+    "salary_inr": 17500.0,
+    "client_id": "CL005",
+    "joining_date": "2022-04-01",
+    "employment_status": "Active",
+    "attendance_pct": 92.9
+  },
+  {
+    "employee_id": "EMP0450",
+    "name": "Rahul Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL005",
+    "joining_date": "2025-10-11",
+    "employment_status": "On Leave",
+    "attendance_pct": 89.2
+  },
+  {
+    "employee_id": "EMP0451",
+    "name": "Priya Das",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL015",
+    "joining_date": "2025-10-10",
+    "employment_status": "Active",
+    "attendance_pct": 90.7
+  },
+  {
+    "employee_id": "EMP0452",
+    "name": "Anaya Kapoor",
+    "department": "Admin",
+    "salary_inr": 25000.0,
+    "client_id": "CL010",
+    "joining_date": "2023-05-30",
+    "employment_status": "Active",
+    "attendance_pct": 93.1
+  },
+  {
+    "employee_id": "EMP0453",
+    "name": "Amit Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL011",
+    "joining_date": "2024-04-14",
+    "employment_status": "Active",
+    "attendance_pct": 95.9
+  },
+  {
+    "employee_id": "EMP0454",
+    "name": "Isha Sharma",
+    "department": "Payroll",
+    "salary_inr": 25500.0,
+    "client_id": "CL025",
+    "joining_date": "2024-11-10",
+    "employment_status": "Inactive",
+    "attendance_pct": 86.7
+  },
+  {
+    "employee_id": "EMP0455",
+    "name": "Rohit Das",
+    "department": "Operations",
+    "salary_inr": 29500.0,
+    "client_id": "CL009",
+    "joining_date": "2020-06-03",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0456",
+    "name": "Anaya Das",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL009",
+    "joining_date": "2019-09-01",
+    "employment_status": "On Leave",
+    "attendance_pct": 99.9
+  },
+  {
+    "employee_id": "EMP0457",
+    "name": "Vihaan Singh",
+    "department": "Housekeeping",
+    "salary_inr": 13000.0,
+    "client_id": "CL007",
+    "joining_date": "2021-07-10",
+    "employment_status": "Active",
+    "attendance_pct": 87.5
+  },
+  {
+    "employee_id": "EMP0458",
+    "name": "Kavya Mehta",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL003",
+    "joining_date": "2023-07-28",
+    "employment_status": "Active",
+    "attendance_pct": 92.6
+  },
+  {
+    "employee_id": "EMP0459",
+    "name": "Vihaan Khan",
+    "department": "Payroll",
+    "salary_inr": 30000.0,
+    "client_id": "CL004",
+    "joining_date": "2019-03-14",
+    "employment_status": "Inactive",
+    "attendance_pct": 95.5
+  },
+  {
+    "employee_id": "EMP0460",
+    "name": "Diya Kapoor",
+    "department": "Housekeeping",
+    "salary_inr": 18500.0,
+    "client_id": "CL024",
+    "joining_date": "2019-03-14",
+    "employment_status": "Inactive",
+    "attendance_pct": 96.1
+  },
+  {
+    "employee_id": "EMP0461",
+    "name": "Karan Malhotra",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL019",
+    "joining_date": "2023-04-23",
+    "employment_status": "On Leave",
+    "attendance_pct": 91.5
+  },
+  {
+    "employee_id": "EMP0462",
+    "name": "Diya Rao",
+    "department": "Housekeeping",
+    "salary_inr": 13500.0,
+    "client_id": "CL005",
+    "joining_date": "2024-02-20",
+    "employment_status": "Active",
+    "attendance_pct": 91.2
+  },
+  {
+    "employee_id": "EMP0463",
+    "name": "Rohit Das",
+    "department": "Security",
+    "salary_inr": 16500.0,
+    "client_id": "CL002",
+    "joining_date": "2022-12-16",
+    "employment_status": "Inactive",
+    "attendance_pct": 88.8
+  },
+  {
+    "employee_id": "EMP0464",
+    "name": "Vihaan Malhotra",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL022",
+    "joining_date": "2023-03-25",
+    "employment_status": "Active",
+    "attendance_pct": 94.0
+  },
+  {
+    "employee_id": "EMP0465",
+    "name": "Priya Singh",
+    "department": "Housekeeping",
+    "salary_inr": 18500.0,
+    "client_id": "CL004",
+    "joining_date": "2023-09-11",
+    "employment_status": "Active",
+    "attendance_pct": 89.3
+  },
+  {
+    "employee_id": "EMP0466",
+    "name": "Kavya Das",
+    "department": "Operations",
+    "salary_inr": 28000.0,
+    "client_id": "CL007",
+    "joining_date": "2021-06-02",
+    "employment_status": "On Leave",
+    "attendance_pct": 83.7
+  },
+  {
+    "employee_id": "EMP0467",
+    "name": "Aarav Sharma",
+    "department": "Security",
+    "salary_inr": 21000.0,
+    "client_id": "CL021",
+    "joining_date": "2024-09-23",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0468",
+    "name": "Vihaan Joshi",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL009",
+    "joining_date": "2025-01-03",
+    "employment_status": "Active",
+    "attendance_pct": 90.4
+  },
+  {
+    "employee_id": "EMP0469",
+    "name": "Arjun Gupta",
+    "department": "Housekeeping",
+    "salary_inr": 15000.0,
+    "client_id": "CL008",
+    "joining_date": "2019-04-28",
+    "employment_status": "Active",
+    "attendance_pct": 90.0
+  },
+  {
+    "employee_id": "EMP0470",
+    "name": "Isha Gupta",
+    "department": "Security",
+    "salary_inr": 20000.0,
+    "client_id": "CL024",
+    "joining_date": "2025-09-28",
+    "employment_status": "Inactive",
+    "attendance_pct": 92.2
+  },
+  {
+    "employee_id": "EMP0471",
+    "name": "Aarav Das",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL021",
+    "joining_date": "2019-03-21",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0472",
+    "name": "Kavya Sharma",
+    "department": "Security",
+    "salary_inr": 18000.0,
+    "client_id": "CL016",
+    "joining_date": "2021-12-05",
+    "employment_status": "Active",
+    "attendance_pct": 89.7
+  },
+  {
+    "employee_id": "EMP0473",
+    "name": "Anaya Gupta",
+    "department": "HR",
+    "salary_inr": 33000.0,
+    "client_id": "CL006",
+    "joining_date": "2019-07-14",
+    "employment_status": "On Leave",
+    "attendance_pct": 93.8
+  },
+  {
+    "employee_id": "EMP0474",
+    "name": "Reyansh Kapoor",
+    "department": "Recruitment",
+    "salary_inr": 20500.0,
+    "client_id": "CL011",
+    "joining_date": "2022-07-06",
+    "employment_status": "On Leave",
+    "attendance_pct": 90.3
+  },
+  {
+    "employee_id": "EMP0475",
+    "name": "Rahul Rao",
+    "department": "Operations",
+    "salary_inr": 27000.0,
+    "client_id": "CL012",
+    "joining_date": "2019-08-13",
+    "employment_status": "Inactive",
+    "attendance_pct": 93.4
+  },
+  {
+    "employee_id": "EMP0476",
+    "name": "Karan Rao",
+    "department": "Operations",
+    "salary_inr": 28500.0,
+    "client_id": "CL007",
+    "joining_date": "2020-12-09",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0477",
+    "name": "Simran Gupta",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL010",
+    "joining_date": "2022-10-16",
+    "employment_status": "Active",
+    "attendance_pct": 96.9
+  },
+  {
+    "employee_id": "EMP0478",
+    "name": "Simran Singh",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL015",
+    "joining_date": "2019-02-02",
+    "employment_status": "Inactive",
+    "attendance_pct": 85.6
+  },
+  {
+    "employee_id": "EMP0479",
+    "name": "Amit Rao",
+    "department": "Security",
+    "salary_inr": 18500.0,
+    "client_id": "CL010",
+    "joining_date": "2020-04-01",
+    "employment_status": "Active",
+    "attendance_pct": 91.0
+  },
+  {
+    "employee_id": "EMP0480",
+    "name": "Simran Kapoor",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL013",
+    "joining_date": "2025-01-16",
+    "employment_status": "Active",
+    "attendance_pct": 92.6
+  },
+  {
+    "employee_id": "EMP0481",
+    "name": "Riya Khan",
+    "department": "Security",
+    "salary_inr": 21000.0,
+    "client_id": "CL009",
+    "joining_date": "2023-11-27",
+    "employment_status": "Active",
+    "attendance_pct": 82.3
+  },
+  {
+    "employee_id": "EMP0482",
+    "name": "Vivaan Verma",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL016",
+    "joining_date": "2024-07-12",
+    "employment_status": "On Leave",
+    "attendance_pct": 96.1
+  },
+  {
+    "employee_id": "EMP0483",
+    "name": "Karan Mehta",
+    "department": "Admin",
+    "salary_inr": 23000.0,
+    "client_id": "CL001",
+    "joining_date": "2022-04-27",
+    "employment_status": "Active",
+    "attendance_pct": 87.2
+  },
+  {
+    "employee_id": "EMP0484",
+    "name": "Reyansh Patel",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL016",
+    "joining_date": "2025-08-19",
+    "employment_status": "Active",
+    "attendance_pct": 89.4
+  },
+  {
+    "employee_id": "EMP0485",
+    "name": "Vihaan Sharma",
+    "department": "Housekeeping",
+    "salary_inr": 12000.0,
+    "client_id": "CL017",
+    "joining_date": "2022-10-17",
+    "employment_status": "Active",
+    "attendance_pct": 84.7
+  },
+  {
+    "employee_id": "EMP0486",
+    "name": "Vihaan Patel",
+    "department": "Security",
+    "salary_inr": 19500.0,
+    "client_id": "CL014",
+    "joining_date": "2021-08-28",
+    "employment_status": "Active",
+    "attendance_pct": 95.5
+  },
+  {
+    "employee_id": "EMP0487",
+    "name": "Amit Gupta",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL009",
+    "joining_date": "2021-09-27",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.6
+  },
+  {
+    "employee_id": "EMP0488",
+    "name": "Aarav Gupta",
+    "department": "Admin",
+    "salary_inr": 22500.0,
+    "client_id": "CL009",
+    "joining_date": "2019-05-20",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0489",
+    "name": "Vivaan Patel",
+    "department": "Operations",
+    "salary_inr": 23000.0,
+    "client_id": "CL020",
+    "joining_date": "2019-02-04",
+    "employment_status": "Active",
+    "attendance_pct": 99.0
+  },
+  {
+    "employee_id": "EMP0490",
+    "name": "Arjun Joshi",
+    "department": "Recruitment",
+    "salary_inr": 21000.0,
+    "client_id": "CL015",
+    "joining_date": "2025-09-30",
+    "employment_status": "Active",
+    "attendance_pct": 99.7
+  },
+  {
+    "employee_id": "EMP0491",
+    "name": "Rahul Singh",
+    "department": "Security",
+    "salary_inr": 20500.0,
+    "client_id": "CL024",
+    "joining_date": "2021-08-28",
+    "employment_status": "Active",
+    "attendance_pct": 92.2
+  },
+  {
+    "employee_id": "EMP0492",
+    "name": "Aanya Kapoor",
+    "department": "Recruitment",
+    "salary_inr": 24500.0,
+    "client_id": "CL019",
+    "joining_date": "2020-01-14",
+    "employment_status": "Active",
+    "attendance_pct": 82.7
+  },
+  {
+    "employee_id": "EMP0493",
+    "name": "Rahul Gupta",
+    "department": "Recruitment",
+    "salary_inr": 24000.0,
+    "client_id": "CL004",
+    "joining_date": "2020-11-29",
+    "employment_status": "Active",
+    "attendance_pct": 79.2
+  },
+  {
+    "employee_id": "EMP0494",
+    "name": "Vivaan Malhotra",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL007",
+    "joining_date": "2023-08-20",
+    "employment_status": "Active",
+    "attendance_pct": 90.9
+  },
+  {
+    "employee_id": "EMP0495",
+    "name": "Rahul Patel",
+    "department": "Housekeeping",
+    "salary_inr": 15500.0,
+    "client_id": "CL002",
+    "joining_date": "2023-05-31",
+    "employment_status": "Inactive",
+    "attendance_pct": 91.6
+  },
+  {
+    "employee_id": "EMP0496",
+    "name": "Isha Singh",
+    "department": "Admin",
+    "salary_inr": 19500.0,
+    "client_id": "CL016",
+    "joining_date": "2024-08-13",
+    "employment_status": "On Leave",
+    "attendance_pct": 94.4
+  },
+  {
+    "employee_id": "EMP0497",
+    "name": "Diya Kapoor",
+    "department": "Operations",
+    "salary_inr": 24500.0,
+    "client_id": "CL005",
+    "joining_date": "2021-03-02",
+    "employment_status": "Active",
+    "attendance_pct": 88.8
+  },
+  {
+    "employee_id": "EMP0498",
+    "name": "Riya Patel",
+    "department": "Housekeeping",
+    "salary_inr": 14500.0,
+    "client_id": "CL021",
+    "joining_date": "2019-12-29",
+    "employment_status": "On Leave",
+    "attendance_pct": 97.2
+  },
+  {
+    "employee_id": "EMP0499",
+    "name": "Aanya Mehta",
+    "department": "HR",
+    "salary_inr": 29500.0,
+    "client_id": "CL020",
+    "joining_date": "2023-06-01",
+    "employment_status": "Inactive",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0500",
+    "name": "Rahul Kapoor",
+    "department": "HR",
+    "salary_inr": 28000.0,
+    "client_id": "CL020",
+    "joining_date": "2021-11-10",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.8
+  },
+  {
+    "employee_id": "EMP0362",
+    "name": "Neha Verma",
+    "department": "housekeeping",
+    "salary_inr": 14000.0,
+    "client_id": "CL008",
+    "joining_date": "2019-12-06",
+    "employment_status": "Active",
+    "attendance_pct": 90.6
+  },
+  {
+    "employee_id": "EMP0074",
+    "name": "Amit Rao",
+    "department": "Housekeeping",
+    "salary_inr": null,
+    "client_id": "CL012",
+    "joining_date": "2025-07-02",
+    "employment_status": "Active",
+    "attendance_pct": 86.7
+  },
+  {
+    "employee_id": "EMP0375",
+    "name": "Rohit Patel",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL024",
+    "joining_date": "2024-10-28",
+    "employment_status": "Inactive",
+    "attendance_pct": 82.8
+  },
+  {
+    "employee_id": "EMP0156",
+    "name": "Diya Sharma",
+    "department": "HR",
+    "salary_inr": 23000.0,
+    "client_id": "CL015",
+    "joining_date": "2025-08-30",
+    "employment_status": "Active",
+    "attendance_pct": 93.6
+  },
+  {
+    "employee_id": "EMP0105",
+    "name": "Aditya Joshi",
+    "department": "Security",
+    "salary_inr": 21500.0,
+    "client_id": "CL015",
+    "joining_date": "2019-11-16",
+    "employment_status": "Active",
+    "attendance_pct": 91.7
+  },
+  {
+    "employee_id": "EMP0395",
+    "name": "Aarav Verma",
+    "department": "Security",
+    "salary_inr": 17000.0,
+    "client_id": "CL009",
+    "joining_date": "2024-05-16",
+    "employment_status": "Active",
+    "attendance_pct": 100.0
+  },
+  {
+    "employee_id": "EMP0378",
+    "name": "Meera Gupta",
+    "department": "Payroll",
+    "salary_inr": 23500.0,
+    "client_id": "CL014",
+    "joining_date": "2025-09-15",
+    "employment_status": "Active",
+    "attendance_pct": 85.9
+  },
+  {
+    "employee_id": "EMP0125",
+    "name": "Isha Rao",
+    "department": "Security",
+    "salary_inr": 19000.0,
+    "client_id": "CL008",
+    "joining_date": "2024-08-20",
+    "employment_status": "Inactive",
+    "attendance_pct": 84.2
+  },
+  {
+    "employee_id": "EMP0069",
+    "name": "Simran Rao",
+    "department": "Housekeeping",
+    "salary_inr": 16500.0,
+    "client_id": "CL022",
+    "joining_date": "2024-03-02",
+    "employment_status": "Active",
+    "attendance_pct": 80.8
+  },
+  {
+    "employee_id": "EMP0451",
+    "name": "Priya Das",
+    "department": "Security",
+    "salary_inr": 15500.0,
+    "client_id": "CL015",
+    "joining_date": "2025-10-10",
+    "employment_status": "Active",
+    "attendance_pct": 90.7
+  }
+]

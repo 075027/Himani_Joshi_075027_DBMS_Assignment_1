@@ -1,0 +1,44 @@
+[
+  {
+    "department": "Admin",
+    "employee_count": 45,
+    "avg_salary": 22211.0,
+    "avg_attendance": 92.7
+  },
+  {
+    "department": "Housekeeping",
+    "employee_count": 107,
+    "avg_salary": 14995.0,
+    "avg_attendance": 92.1
+  },
+  {
+    "department": "Hr",
+    "employee_count": 50,
+    "avg_salary": 28460.0,
+    "avg_attendance": 91.6
+  },
+  {
+    "department": "Operations",
+    "employee_count": 71,
+    "avg_salary": 25437.0,
+    "avg_attendance": 92.0
+  },
+  {
+    "department": "Payroll",
+    "employee_count": 37,
+    "avg_salary": 26669.0,
+    "avg_attendance": 92.1
+  },
+  {
+    "department": "Recruitment",
+    "employee_count": 55,
+    "avg_salary": 24382.0,
+    "avg_attendance": 91.1
+  },
+  {
+    "department": "Security",
+    "employee_count": 135,
+    "avg_salary": 17893.0,
+    "avg_attendance": 90.8
+  }
+]

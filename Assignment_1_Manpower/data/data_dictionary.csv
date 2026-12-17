@@ -1,0 +1,9 @@
+Field,Meaning,Type,Unit,Allowed values / rule,Missing allowed?
+employee_id,Unique employee identifier,String,ID,Unique; not missing,No
+name,Employee full name,String,Text,Non-empty text,No
+department,Employee department,String,Category,"Security, Housekeeping, Operations, HR, Recruitment, Payroll, Admin",No
+salary_inr,Monthly salary,Number,INR/month,Greater than 0,No
+client_id,Assigned client identifier,String,ID,Must match a client_id; may be NA only if unassigned,"Yes, for unassigned staff"
+joining_date,Employee joining date,Date (ISO string),Date,Valid date,No
+employment_status,Current employment status,String,Category,"Active, On Leave, Inactive",No
+attendance_pct,Attendance percentage,Number,Percent,0 to 100 inclusive,No

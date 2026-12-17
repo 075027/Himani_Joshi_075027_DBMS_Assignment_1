@@ -1,0 +1,26 @@
+[
+  {
+    "Issue": "Duplicate employee IDs",
+    "Before": "10",
+    "After": "0",
+    "Action": "Keep first row per employee_id"
+  },
+  {
+    "Issue": "Missing salary",
+    "Before": "5",
+    "After": "0",
+    "Action": "Impute department median"
+  },
+  {
+    "Issue": "Attendance outside 0–100",
+    "Before": "5",
+    "After": "0",
+    "Action": "Treat as invalid; impute median"
+  },
+  {
+    "Issue": "Department case variants",
+    "Before": "15 deliberate altered labels",
+    "After": "0 inconsistent labels",
+    "Action": "Standardise department names to title case"
+  }
+]

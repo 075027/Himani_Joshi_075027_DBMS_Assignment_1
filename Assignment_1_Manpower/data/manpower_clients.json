@@ -1,0 +1,127 @@
+[
+  {
+    "client_id": "CL001",
+    "client_name": "Client Organisation 01",
+    "industry": "Manufacturing"
+  },
+  {
+    "client_id": "CL002",
+    "client_name": "Client Organisation 02",
+    "industry": "Manufacturing"
+  },
+  {
+    "client_id": "CL003",
+    "client_name": "Client Organisation 03",
+    "industry": "Retail"
+  },
+  {
+    "client_id": "CL004",
+    "client_name": "Client Organisation 04",
+    "industry": "Retail"
+  },
+  {
+    "client_id": "CL005",
+    "client_name": "Client Organisation 05",
+    "industry": "Hospitality"
+  },
+  {
+    "client_id": "CL006",
+    "client_name": "Client Organisation 06",
+    "industry": "Hospitality"
+  },
+  {
+    "client_id": "CL007",
+    "client_name": "Client Organisation 07",
+    "industry": "Healthcare"
+  },
+  {
+    "client_id": "CL008",
+    "client_name": "Client Organisation 08",
+    "industry": "Manufacturing"
+  },
+  {
+    "client_id": "CL009",
+    "client_name": "Client Organisation 09",
+    "industry": "Healthcare"
+  },
+  {
+    "client_id": "CL010",
+    "client_name": "Client Organisation 10",
+    "industry": "Healthcare"
+  },
+  {
+    "client_id": "CL011",
+    "client_name": "Client Organisation 11",
+    "industry": "Healthcare"
+  },
+  {
+    "client_id": "CL012",
+    "client_name": "Client Organisation 12",
+    "industry": "IT"
+  },
+  {
+    "client_id": "CL013",
+    "client_name": "Client Organisation 13",
+    "industry": "Hospitality"
+  },
+  {
+    "client_id": "CL014",
+    "client_name": "Client Organisation 14",
+    "industry": "Manufacturing"
+  },
+  {
+    "client_id": "CL015",
+    "client_name": "Client Organisation 15",
+    "industry": "Retail"
+  },
+  {
+    "client_id": "CL016",
+    "client_name": "Client Organisation 16",
+    "industry": "Hospitality"
+  },
+  {
+    "client_id": "CL017",
+    "client_name": "Client Organisation 17",
+    "industry": "Hospitality"
+  },
+  {
+    "client_id": "CL018",
+    "client_name": "Client Organisation 18",
+    "industry": "Retail"
+  },
+  {
+    "client_id": "CL019",
+    "client_name": "Client Organisation 19",
+    "industry": "Manufacturing"
+  },
+  {
+    "client_id": "CL020",
+    "client_name": "Client Organisation 20",
+    "industry": "Healthcare"
+  },
+  {
+    "client_id": "CL021",
+    "client_name": "Client Organisation 21",
+    "industry": "Retail"
+  },
+  {
+    "client_id": "CL022",
+    "client_name": "Client Organisation 22",
+    "industry": "Hospitality"
+  },
+  {
+    "client_id": "CL023",
+    "client_name": "Client Organisation 23",
+    "industry": "IT"
+  },
+  {
+    "client_id": "CL024",
+    "client_name": "Client Organisation 24",
+    "industry": "Retail"
+  },
+  {
+    "client_id": "CL025",
+    "client_name": "Client Organisation 25",
+    "industry": "Retail"
+  }
+]

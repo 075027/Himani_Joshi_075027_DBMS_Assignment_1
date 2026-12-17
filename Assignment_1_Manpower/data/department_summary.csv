@@ -1,0 +1,8 @@
+department,employee_count,avg_salary,avg_attendance
+Admin,45,22211.0,92.7
+Housekeeping,107,14995.0,92.1
+Hr,50,28460.0,91.6
+Operations,71,25437.0,92.0
+Payroll,37,26669.0,92.1
+Recruitment,55,24382.0,91.1
+Security,135,17893.0,90.8

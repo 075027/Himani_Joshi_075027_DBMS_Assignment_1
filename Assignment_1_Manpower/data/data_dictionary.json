@@ -1,0 +1,66 @@
+[
+  {
+    "Field": "employee_id",
+    "Meaning": "Unique employee identifier",
+    "Type": "String",
+    "Unit": "ID",
+    "Allowed values / rule": "Unique; not missing",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "name",
+    "Meaning": "Employee full name",
+    "Type": "String",
+    "Unit": "Text",
+    "Allowed values / rule": "Non-empty text",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "department",
+    "Meaning": "Employee department",
+    "Type": "String",
+    "Unit": "Category",
+    "Allowed values / rule": "Security, Housekeeping, Operations, HR, Recruitment, Payroll, Admin",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "salary_inr",
+    "Meaning": "Monthly salary",
+    "Type": "Number",
+    "Unit": "INR/month",
+    "Allowed values / rule": "Greater than 0",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "client_id",
+    "Meaning": "Assigned client identifier",
+    "Type": "String",
+    "Unit": "ID",
+    "Allowed values / rule": "Must match a client_id; may be NA only if unassigned",
+    "Missing allowed?": "Yes, for unassigned staff"
+  },
+  {
+    "Field": "joining_date",
+    "Meaning": "Employee joining date",
+    "Type": "Date (ISO string)",
+    "Unit": "Date",
+    "Allowed values / rule": "Valid date",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "employment_status",
+    "Meaning": "Current employment status",
+    "Type": "String",
+    "Unit": "Category",
+    "Allowed values / rule": "Active, On Leave, Inactive",
+    "Missing allowed?": "No"
+  },
+  {
+    "Field": "attendance_pct",
+    "Meaning": "Attendance percentage",
+    "Type": "Number",
+    "Unit": "Percent",
+    "Allowed values / rule": "0 to 100 inclusive",
+    "Missing allowed?": "No"
+  }
+]

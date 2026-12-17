@@ -1,0 +1,5 @@
+Issue,Before,After,Action
+Duplicate employee IDs,10,0,Keep first row per employee_id
+Missing salary,5,0,Impute department median
+Attendance outside 0–100,5,0,Treat as invalid; impute median
+Department case variants,15 deliberate altered labels,0 inconsistent labels,Standardise department names to title case

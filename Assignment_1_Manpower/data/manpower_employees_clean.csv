@@ -1,0 +1,501 @@
+employee_id,name,department,salary_inr,client_id,joining_date,employment_status,attendance_pct
+EMP0001,Aditya Malhotra,Security,19500.0,CL013,2019-04-07,Inactive,85.9
+EMP0002,Anaya Khan,Admin,15500.0,CL015,2025-02-14,On Leave,100.0
+EMP0003,Amit Das,Security,15000.0,CL024,2025-10-03,Active,92.6
+EMP0004,Rahul Malhotra,Admin,24500.0,CL017,2022-09-10,Active,91.8
+EMP0005,Reyansh Patel,Housekeeping,14000.0,CL019,2019-03-21,On Leave,96.9
+EMP0006,Isha Sharma,Operations,28500.0,CL020,2020-01-21,Active,97.4
+EMP0007,Karan Das,Security,15000.0,CL003,2022-07-29,Active,85.7
+EMP0008,Vivaan Malhotra,Hr,31500.0,CL005,2021-08-03,Inactive,97.6
+EMP0009,Amit Mehta,Security,15500.0,CL022,2021-05-29,Active,92.5
+EMP0010,Simran Kapoor,Housekeeping,14500.0,CL024,2022-04-01,Active,92.8
+EMP0011,Priya Sharma,Hr,38000.0,CL006,2025-05-08,Inactive,90.5
+EMP0012,Kavya Patel,Housekeeping,12000.0,CL018,2022-10-12,Active,94.9
+EMP0013,Kavya Gupta,Security,20000.0,CL010,2019-06-09,Active,89.2
+EMP0014,Karan Joshi,Housekeeping,14500.0,CL007,2025-06-17,Inactive,86.5
+EMP0015,Arjun Gupta,Admin,20000.0,CL004,2023-03-05,Active,97.3
+EMP0016,Meera Malhotra,Security,16000.0,CL012,2023-09-27,Inactive,92.0
+EMP0017,Anaya Khan,Housekeeping,13500.0,CL017,2021-11-04,On Leave,91.2
+EMP0018,Simran Kapoor,Operations,22500.0,CL019,2023-08-28,Active,100.0
+EMP0019,Vivaan Verma,Payroll,27000.0,CL003,2021-01-26,Active,86.8
+EMP0020,Vihaan Malhotra,Operations,29000.0,CL019,2021-03-07,Active,90.0
+EMP0021,Diya Patel,Admin,22000.0,CL017,2020-01-23,Active,92.6
+EMP0022,Anaya Khan,Payroll,25500.0,CL017,2021-02-16,Active,93.3
+EMP0023,Riya Verma,Security,16500.0,CL007,2019-10-01,On Leave,88.8
+EMP0024,Neha Sharma,Recruitment,23500.0,CL016,2023-03-02,Inactive,88.9
+EMP0025,Vivaan Patel,Housekeeping,15500.0,CL001,2021-10-15,Active,84.3
+EMP0026,Vivaan Malhotra,Payroll,23000.0,CL013,2019-05-12,Active,83.8
+EMP0027,Karan Gupta,Recruitment,23500.0,CL002,2019-01-16,On Leave,84.2
+EMP0028,Aanya Rao,Security,17500.0,CL008,2021-06-03,On Leave,92.3
+EMP0029,Neha Gupta,Payroll,32000.0,CL004,2021-10-17,Inactive,92.7
+EMP0030,Aarav Joshi,Security,19000.0,CL003,2019-02-24,Inactive,94.0
+EMP0031,Reyansh Gupta,Admin,24500.0,CL023,2025-09-07,Inactive,92.3
+EMP0032,Kavya Malhotra,Security,14500.0,CL006,2022-02-01,Active,83.7
+EMP0033,Reyansh Malhotra,Recruitment,28500.0,CL025,2025-04-15,On Leave,95.3
+EMP0034,Rahul Malhotra,Recruitment,28000.0,CL013,2022-10-04,Inactive,92.1
+EMP0035,Riya Khan,Housekeeping,15000.0,CL023,2022-10-03,Active,86.0
+EMP0036,Anaya Khan,Hr,23000.0,CL014,2020-02-26,Active,98.4
+EMP0037,Simran Sharma,Housekeeping,16000.0,CL025,2023-12-10,Active,89.9
+EMP0038,Aditya Kapoor,Operations,27500.0,CL007,2021-05-30,On Leave,90.7
+EMP0039,Reyansh Das,Security,19500.0,CL019,2025-10-18,On Leave,87.1
+EMP0040,Reyansh Rao,Housekeeping,14000.0,CL021,2021-06-09,Active,100.0
+EMP0041,Diya Mehta,Payroll,34500.0,CL005,2022-03-24,Active,100.0
+EMP0042,Meera Gupta,Housekeeping,15000.0,CL007,2019-06-11,Active,98.2
+EMP0043,Neha Singh,Housekeeping,14500.0,CL013,2020-04-08,Active,92.5
+EMP0044,Karan Khan,Recruitment,20000.0,CL017,2024-07-23,Active,94.1
+EMP0045,Simran Rao,Housekeeping,18500.0,CL020,2023-12-10,Active,94.2
+EMP0046,Riya Mehta,Security,19000.0,CL003,2024-10-08,Active,90.6
+EMP0047,Aarav Rao,Housekeeping,15000.0,CL010,2025-09-22,On Leave,96.8
+EMP0048,Amit Das,Operations,25500.0,CL004,2025-03-26,Active,86.5
+EMP0049,Vihaan Gupta,Recruitment,24000.0,CL013,2021-07-05,Active,87.3
+EMP0050,Reyansh Sharma,Security,18500.0,CL023,2021-04-05,Active,96.7
+EMP0051,Aanya Singh,Payroll,29500.0,CL004,2019-04-03,On Leave,90.3
+EMP0052,Simran Malhotra,Recruitment,22000.0,CL020,2022-02-02,Active,88.1
+EMP0053,Rahul Verma,Payroll,27000.0,CL002,2024-06-25,Active,96.2
+EMP0054,Isha Gupta,Security,17500.0,CL008,2023-10-16,Inactive,90.7
+EMP0055,Anaya Malhotra,Housekeeping,12000.0,CL023,2023-11-30,Inactive,91.5
+EMP0056,Amit Malhotra,Housekeeping,13000.0,CL013,2023-05-02,Active,88.6
+EMP0057,Meera Verma,Recruitment,27000.0,CL022,2022-12-30,Active,100.0
+EMP0058,Aarav Singh,Security,17000.0,CL001,2020-05-16,On Leave,100.0
+EMP0059,Simran Verma,Operations,22000.0,CL013,2024-05-10,Inactive,89.6
+EMP0060,Vihaan Gupta,Operations,28000.0,CL023,2019-05-25,Active,81.7
+EMP0061,Simran Das,Security,20000.0,CL020,2025-03-04,Active,86.8
+EMP0062,Isha Gupta,Housekeeping,12500.0,CL014,2025-01-05,On Leave,92.8
+EMP0063,Meera Patel,Housekeeping,17500.0,CL011,2025-05-20,Active,93.0
+EMP0064,Anaya Kapoor,Operations,22000.0,CL007,2025-01-13,Active,95.7
+EMP0065,Riya Verma,Security,20000.0,CL023,2020-01-15,Inactive,90.3
+EMP0066,Simran Verma,Security,18500.0,CL002,2024-07-26,Active,94.8
+EMP0067,Kavya Singh,Recruitment,27000.0,CL003,2022-07-24,Active,95.0
+EMP0068,Karan Gupta,Recruitment,25000.0,CL005,2021-01-17,Inactive,97.3
+EMP0069,Simran Rao,Housekeeping,16500.0,CL022,2024-03-02,Active,80.8
+EMP0070,Karan Khan,Security,17500.0,CL003,2020-04-21,Active,97.4
+EMP0071,Rahul Singh,Payroll,32000.0,CL002,2020-06-19,Active,100.0
+EMP0072,Anaya Malhotra,Operations,23000.0,CL022,2019-12-30,On Leave,91.6
+EMP0073,Anaya Das,Operations,23000.0,CL025,2022-01-29,Active,100.0
+EMP0074,Amit Rao,Housekeeping,14000.0,CL012,2025-07-02,Active,86.7
+EMP0075,Neha Rao,Housekeeping,13000.0,CL018,2021-01-31,Inactive,87.1
+EMP0076,Reyansh Verma,Security,17500.0,CL013,2025-09-10,Inactive,85.5
+EMP0077,Simran Rao,Operations,29500.0,CL019,2024-01-31,On Leave,100.0
+EMP0078,Simran Mehta,Operations,22000.0,CL011,2021-02-17,Active,98.8
+EMP0079,Karan Mehta,Operations,25000.0,CL021,2020-08-26,On Leave,92.1
+EMP0080,Karan Gupta,Housekeeping,14000.0,CL024,2025-06-08,Inactive,100.0
+EMP0081,Arjun Rao,Recruitment,22500.0,CL024,2021-11-16,Active,80.9
+EMP0082,Meera Gupta,Hr,31000.0,CL024,2025-08-30,Inactive,99.4
+EMP0083,Anaya Mehta,Payroll,26500.0,CL012,2021-02-22,Active,96.7
+EMP0084,Meera Das,Security,17000.0,CL025,2021-04-03,On Leave,95.3
+EMP0085,Kavya Sharma,Hr,25500.0,CL003,2022-10-25,Inactive,78.6
+EMP0086,Neha Malhotra,Housekeeping,14500.0,CL021,2023-10-25,On Leave,100.0
+EMP0087,Rohit Mehta,Housekeeping,17000.0,CL018,2023-06-04,Active,91.5
+EMP0088,Aarav Joshi,Payroll,19000.0,CL002,2022-04-09,On Leave,99.7
+EMP0089,Rohit Mehta,Operations,23000.0,CL015,2023-06-29,Active,99.0
+EMP0090,Rahul Rao,Hr,28000.0,CL006,2025-07-04,Active,90.7
+EMP0091,Anaya Khan,Housekeeping,14000.0,CL021,2022-05-11,Inactive,99.3
+EMP0092,Aanya Khan,Housekeeping,12000.0,CL004,2019-09-09,Active,100.0
+EMP0093,Amit Singh,Housekeeping,16000.0,CL016,2023-02-10,Active,95.4
+EMP0094,Priya Gupta,Housekeeping,17500.0,CL004,2022-12-19,Active,87.2
+EMP0095,Reyansh Rao,Security,15000.0,CL016,2025-08-05,Active,96.8
+EMP0096,Kavya Khan,Operations,25500.0,CL013,2023-04-17,Active,94.5
+EMP0097,Rahul Gupta,Housekeeping,15500.0,CL016,2022-09-05,On Leave,100.0
+EMP0098,Riya Patel,Admin,23000.0,CL001,2024-11-23,Active,86.7
+EMP0099,Meera Joshi,Security,14000.0,CL005,2020-05-14,Active,100.0
+EMP0100,Aanya Mehta,Security,18000.0,CL006,2024-06-10,Inactive,81.8
+EMP0101,Rahul Gupta,Admin,24000.0,CL001,2023-07-22,Active,100.0
+EMP0102,Vihaan Rao,Security,15500.0,CL017,2020-11-17,Inactive,81.6
+EMP0103,Karan Sharma,Admin,24000.0,CL021,2024-03-23,Active,100.0
+EMP0104,Riya Verma,Hr,30500.0,CL001,2024-02-06,Inactive,89.8
+EMP0105,Aditya Joshi,Security,21500.0,CL015,2019-11-16,Active,91.7
+EMP0106,Aarav Sharma,Operations,22500.0,CL002,2021-08-03,On Leave,95.9
+EMP0107,Aarav Joshi,Hr,26000.0,CL016,2019-08-28,Active,95.9
+EMP0108,Arjun Gupta,Admin,21500.0,CL002,2022-09-26,Active,89.5
+EMP0109,Priya Patel,Payroll,30000.0,CL014,2022-11-04,On Leave,97.3
+EMP0110,Kavya Rao,Security,17500.0,CL003,2022-06-27,Active,91.1
+EMP0111,Isha Rao,Operations,27000.0,CL001,2023-08-15,Active,97.5
+EMP0112,Rahul Kapoor,Recruitment,26000.0,CL009,2021-01-04,Active,97.1
+EMP0113,Anaya Rao,Security,18000.0,CL023,2024-07-25,Active,83.4
+EMP0114,Isha Rao,Operations,25500.0,CL021,2025-07-24,Inactive,82.5
+EMP0115,Reyansh Rao,Security,20000.0,CL016,2024-02-21,Inactive,90.5
+EMP0116,Reyansh Kapoor,Housekeeping,15500.0,CL007,2025-08-18,On Leave,89.4
+EMP0117,Meera Patel,Security,20500.0,CL016,2023-12-16,On Leave,85.4
+EMP0118,Reyansh Joshi,Payroll,27000.0,CL011,2024-05-02,Active,75.9
+EMP0119,Aarav Singh,Payroll,23000.0,CL008,2024-07-20,Active,99.9
+EMP0120,Kavya Sharma,Housekeeping,16500.0,CL016,2020-05-28,Active,90.3
+EMP0121,Priya Rao,Admin,23000.0,CL025,2024-06-12,On Leave,95.5
+EMP0122,Amit Gupta,Housekeeping,15500.0,CL002,2021-01-26,On Leave,86.2
+EMP0123,Vivaan Das,Hr,28500.0,CL001,2021-04-22,Inactive,91.4
+EMP0124,Anaya Verma,Housekeeping,16500.0,CL025,2020-11-13,Inactive,92.1
+EMP0125,Isha Rao,Security,19000.0,CL008,2024-08-20,Inactive,84.2
+EMP0126,Priya Kapoor,Security,14500.0,CL005,2019-08-07,Active,97.5
+EMP0127,Amit Sharma,Security,18000.0,CL011,2019-01-16,Active,86.5
+EMP0128,Riya Kapoor,Housekeeping,17000.0,CL017,2025-09-29,Inactive,94.9
+EMP0129,Aanya Kapoor,Recruitment,25000.0,CL022,2024-03-13,Active,88.3
+EMP0130,Meera Verma,Security,19500.0,CL025,2021-01-04,Active,84.3
+EMP0131,Isha Malhotra,Security,16000.0,CL021,2025-09-19,Active,93.9
+EMP0132,Aditya Verma,Admin,26000.0,CL009,2024-03-11,Active,93.0
+EMP0133,Rahul Sharma,Admin,25000.0,CL006,2019-06-17,Active,82.7
+EMP0134,Reyansh Gupta,Admin,19000.0,CL010,2021-04-11,Active,96.2
+EMP0135,Priya Singh,Security,19500.0,CL018,2021-06-05,Inactive,81.6
+EMP0136,Arjun Singh,Housekeeping,12000.0,CL013,2024-09-12,Inactive,92.2
+EMP0137,Priya Joshi,Security,19000.0,CL001,2022-06-17,Active,92.3
+EMP0138,Kavya Gupta,Hr,30000.0,CL019,2022-06-27,Active,97.2
+EMP0139,Aarav Patel,Recruitment,21000.0,CL003,2019-03-26,Active,91.2
+EMP0140,Aanya Gupta,Recruitment,21500.0,CL019,2022-07-28,Active,80.2
+EMP0141,Aarav Sharma,Recruitment,31000.0,CL018,2024-02-26,Inactive,84.9
+EMP0142,Aarav Rao,Operations,28500.0,CL005,2022-04-17,Active,97.1
+EMP0143,Isha Rao,Security,14500.0,CL016,2023-07-21,Inactive,88.0
+EMP0144,Vihaan Joshi,Security,19500.0,CL007,2025-08-14,Active,100.0
+EMP0145,Vivaan Patel,Security,16000.0,CL005,2023-08-21,On Leave,87.0
+EMP0146,Isha Malhotra,Operations,28500.0,CL002,2023-09-29,Active,90.9
+EMP0147,Aanya Sharma,Housekeeping,15000.0,CL016,2019-01-24,On Leave,91.1
+EMP0148,Meera Khan,Housekeeping,15500.0,CL010,2019-09-22,Active,87.9
+EMP0149,Vivaan Singh,Housekeeping,15000.0,CL007,2023-06-10,Active,90.7
+EMP0150,Aditya Khan,Operations,28500.0,CL022,2023-03-06,On Leave,85.5
+EMP0151,Aanya Sharma,Hr,24000.0,CL007,2020-07-20,Active,86.2
+EMP0152,Amit Verma,Hr,25500.0,CL018,2025-05-10,Active,85.3
+EMP0153,Diya Das,Security,16000.0,CL001,2023-09-30,Active,88.4
+EMP0154,Aarav Mehta,Security,20000.0,CL013,2021-07-06,Active,89.9
+EMP0155,Anaya Mehta,Recruitment,21000.0,CL024,2024-10-31,Active,86.1
+EMP0156,Diya Sharma,Hr,23000.0,CL015,2025-08-30,Active,93.6
+EMP0157,Isha Malhotra,Security,17000.0,CL017,2020-07-08,On Leave,90.3
+EMP0158,Anaya Verma,Security,16500.0,CL024,2019-10-23,Active,85.3
+EMP0159,Simran Verma,Recruitment,26000.0,CL013,2019-06-05,Active,90.8
+EMP0160,Aditya Verma,Security,21500.0,CL008,2024-01-05,Active,93.3
+EMP0161,Rahul Singh,Admin,22500.0,CL024,2022-02-24,Active,100.0
+EMP0162,Neha Singh,Admin,25500.0,CL022,2021-10-01,Active,90.8
+EMP0163,Aarav Kapoor,Security,16500.0,CL011,2022-05-23,Active,83.9
+EMP0164,Neha Sharma,Housekeeping,16000.0,CL008,2021-12-03,Inactive,95.7
+EMP0165,Karan Khan,Recruitment,24000.0,CL007,2021-09-13,Active,90.5
+EMP0166,Vivaan Mehta,Hr,26500.0,CL022,2022-11-13,Active,100.0
+EMP0167,Meera Verma,Operations,26000.0,CL011,2021-01-20,Inactive,79.5
+EMP0168,Isha Das,Hr,35500.0,CL003,2020-11-20,On Leave,84.8
+EMP0169,Arjun Mehta,Hr,28500.0,CL021,2019-02-21,Active,82.5
+EMP0170,Simran Singh,Security,14500.0,CL014,2023-09-04,Inactive,100.0
+EMP0171,Rohit Singh,Security,21000.0,CL017,2020-01-04,Inactive,89.7
+EMP0172,Neha Rao,Security,23000.0,CL021,2020-07-27,On Leave,83.1
+EMP0173,Anaya Joshi,Hr,26500.0,CL016,2021-10-22,Active,97.7
+EMP0174,Aanya Khan,Hr,26500.0,CL013,2021-09-10,On Leave,94.0
+EMP0175,Simran Kapoor,Housekeeping,12500.0,CL014,2019-01-01,Active,86.6
+EMP0176,Vivaan Das,Recruitment,21500.0,CL001,2024-12-06,Active,94.1
+EMP0177,Isha Singh,Operations,23000.0,CL019,2020-01-05,Active,82.9
+EMP0178,Reyansh Mehta,Security,18000.0,CL011,2021-04-27,Active,86.5
+EMP0179,Diya Das,Housekeeping,16000.0,CL008,2021-02-24,Active,95.0
+EMP0180,Amit Singh,Recruitment,22500.0,CL006,2023-12-07,Active,85.1
+EMP0181,Vivaan Khan,Hr,32000.0,CL012,2024-01-25,Active,90.7
+EMP0182,Vivaan Mehta,Security,15500.0,CL014,2023-02-15,Inactive,97.0
+EMP0183,Amit Das,Housekeeping,14000.0,CL019,2022-06-25,Active,89.0
+EMP0184,Arjun Patel,Housekeeping,17500.0,CL015,2021-01-12,Active,85.2
+EMP0185,Amit Rao,Hr,22500.0,CL021,2025-04-14,On Leave,93.4
+EMP0186,Priya Verma,Operations,26500.0,CL016,2025-10-15,Active,93.5
+EMP0187,Amit Patel,Operations,31000.0,CL018,2023-11-20,On Leave,87.9
+EMP0188,Arjun Sharma,Operations,27500.0,CL009,2020-02-10,Active,93.0
+EMP0189,Aarav Malhotra,Security,20500.0,CL005,2021-11-30,On Leave,88.5
+EMP0190,Neha Das,Security,17500.0,CL002,2023-08-07,Inactive,96.0
+EMP0191,Isha Joshi,Payroll,26000.0,CL016,2022-11-10,Active,100.0
+EMP0192,Arjun Patel,Payroll,26500.0,CL007,2019-10-23,Active,98.4
+EMP0193,Kavya Gupta,Operations,24000.0,CL006,2023-02-26,Active,100.0
+EMP0194,Isha Malhotra,Security,15500.0,CL017,2021-08-11,On Leave,94.4
+EMP0195,Neha Joshi,Security,17500.0,CL013,2021-08-15,Active,89.9
+EMP0196,Neha Das,Security,18500.0,CL012,2021-08-12,Inactive,100.0
+EMP0197,Anaya Joshi,Housekeeping,17500.0,CL023,2021-06-16,Active,100.0
+EMP0198,Aarav Malhotra,Operations,27500.0,CL025,2024-02-09,Inactive,98.7
+EMP0199,Rahul Das,Admin,23500.0,CL013,2024-11-16,Inactive,84.2
+EMP0200,Isha Mehta,Recruitment,20500.0,CL025,2020-08-31,Active,100.0
+EMP0201,Kavya Das,Housekeeping,14000.0,CL020,2022-03-02,Active,86.6
+EMP0202,Arjun Verma,Operations,25000.0,CL019,2024-07-23,Active,100.0
+EMP0203,Anaya Khan,Housekeeping,17500.0,CL002,2019-10-16,Active,93.9
+EMP0204,Aditya Rao,Admin,23500.0,CL013,2019-09-07,On Leave,96.2
+EMP0205,Rohit Malhotra,Housekeeping,17000.0,CL013,2023-05-14,Active,81.7
+EMP0206,Karan Das,Operations,27500.0,CL016,2020-07-22,On Leave,100.0
+EMP0207,Aarav Rao,Hr,25500.0,CL019,2024-09-03,Inactive,90.5
+EMP0208,Vihaan Das,Security,19500.0,CL003,2022-09-29,On Leave,93.9
+EMP0209,Kavya Joshi,Housekeeping,14000.0,CL009,2022-09-06,Inactive,96.4
+EMP0210,Isha Malhotra,Hr,24500.0,CL004,2024-04-13,Active,97.6
+EMP0211,Rohit Patel,Hr,27500.0,CL013,2024-08-16,Active,96.6
+EMP0212,Rohit Sharma,Security,19500.0,CL016,2020-05-30,Active,82.1
+EMP0213,Priya Mehta,Recruitment,23000.0,CL019,2021-08-08,Active,94.4
+EMP0214,Reyansh Kapoor,Hr,30000.0,CL017,2022-07-09,Active,93.1
+EMP0215,Vivaan Kapoor,Housekeeping,14000.0,CL023,2023-06-11,Active,87.9
+EMP0216,Priya Patel,Operations,28000.0,CL007,2019-09-23,Active,96.2
+EMP0217,Karan Singh,Hr,28000.0,CL001,2021-04-02,Active,96.2
+EMP0218,Anaya Malhotra,Security,20500.0,CL024,2023-11-10,Active,90.0
+EMP0219,Anaya Gupta,Recruitment,29000.0,CL015,2023-01-27,Active,89.0
+EMP0220,Diya Mehta,Housekeeping,13500.0,CL006,2022-01-21,On Leave,92.7
+EMP0221,Meera Khan,Hr,27000.0,CL007,2022-04-01,On Leave,98.5
+EMP0222,Arjun Rao,Security,17500.0,CL025,2020-09-30,Inactive,82.7
+EMP0223,Karan Kapoor,Housekeeping,12000.0,CL022,2024-02-23,Active,97.4
+EMP0224,Priya Patel,Housekeeping,16000.0,CL025,2025-04-02,Active,92.5
+EMP0225,Meera Joshi,Security,21500.0,CL023,2019-12-23,On Leave,89.2
+EMP0226,Diya Gupta,Recruitment,26500.0,CL018,2019-01-12,Active,83.8
+EMP0227,Aanya Gupta,Recruitment,23500.0,CL004,2019-08-13,Active,99.8
+EMP0228,Simran Gupta,Housekeeping,13500.0,CL013,2019-11-23,Active,96.6
+EMP0229,Rahul Kapoor,Security,15500.0,CL015,2024-12-21,Active,98.1
+EMP0230,Simran Das,Recruitment,24500.0,CL010,2019-06-04,Active,100.0
+EMP0231,Karan Rao,Admin,25500.0,CL014,2024-10-08,Inactive,86.3
+EMP0232,Vivaan Mehta,Security,15500.0,CL022,2019-09-20,On Leave,81.9
+EMP0233,Kavya Rao,Recruitment,23000.0,CL002,2024-04-18,Active,98.5
+EMP0234,Anaya Malhotra,Security,17000.0,CL007,2019-11-22,Active,100.0
+EMP0235,Priya Singh,Operations,28000.0,CL015,2023-08-14,Active,81.7
+EMP0236,Kavya Verma,Admin,21500.0,CL020,2025-05-23,Active,87.1
+EMP0237,Amit Patel,Operations,26500.0,CL003,2021-11-28,Inactive,90.7
+EMP0238,Kavya Rao,Security,19000.0,CL008,2020-06-11,Active,98.7
+EMP0239,Neha Khan,Operations,23000.0,CL010,2021-06-30,Active,85.0
+EMP0240,Amit Mehta,Recruitment,26500.0,CL023,2019-11-07,Active,100.0
+EMP0241,Diya Rao,Hr,25000.0,CL002,2019-10-29,On Leave,93.2
+EMP0242,Vivaan Verma,Security,20500.0,CL018,2020-09-28,Active,94.9
+EMP0243,Rohit Patel,Admin,17000.0,CL005,2024-03-04,Active,88.7
+EMP0244,Neha Sharma,Recruitment,21500.0,CL019,2024-08-29,Active,83.4
+EMP0245,Diya Gupta,Security,20500.0,CL015,2019-04-18,Active,93.0
+EMP0246,Neha Khan,Housekeeping,13500.0,CL023,2023-06-07,Inactive,95.2
+EMP0247,Isha Khan,Operations,23000.0,CL011,2022-09-19,Active,83.1
+EMP0248,Simran Khan,Payroll,20500.0,CL022,2023-06-05,Active,86.7
+EMP0249,Vihaan Kapoor,Housekeeping,13500.0,CL020,2025-07-16,Active,100.0
+EMP0250,Aarav Gupta,Housekeeping,15500.0,CL002,2021-05-21,Active,89.0
+EMP0251,Vihaan Kapoor,Hr,29000.0,CL018,2025-02-01,Active,87.9
+EMP0252,Diya Malhotra,Security,19500.0,CL014,2024-01-18,Inactive,88.5
+EMP0253,Isha Das,Operations,20500.0,CL019,2021-03-12,Active,87.7
+EMP0254,Aarav Sharma,Security,14000.0,CL001,2021-03-21,Active,97.2
+EMP0255,Riya Das,Housekeeping,14000.0,CL005,2025-09-15,Active,91.3
+EMP0256,Aanya Das,Housekeeping,15000.0,CL010,2024-01-08,Active,100.0
+EMP0257,Aarav Sharma,Payroll,24500.0,CL013,2022-02-24,Inactive,91.4
+EMP0258,Rohit Mehta,Admin,24500.0,CL020,2023-03-29,On Leave,97.8
+EMP0259,Riya Sharma,Admin,22500.0,CL006,2024-06-15,Active,96.2
+EMP0260,Amit Das,Security,19000.0,CL021,2024-09-10,Active,94.4
+EMP0261,Simran Gupta,Recruitment,20000.0,CL016,2023-07-26,Active,83.9
+EMP0262,Karan Verma,Housekeeping,19000.0,CL016,2024-01-30,Active,90.6
+EMP0263,Reyansh Patel,Admin,19000.0,CL013,2022-02-11,Active,100.0
+EMP0264,Kavya Singh,Admin,20000.0,CL003,2022-09-18,Active,86.0
+EMP0265,Riya Mehta,Hr,33500.0,CL007,2025-06-11,Active,100.0
+EMP0266,Simran Joshi,Security,15000.0,CL011,2022-07-14,Active,89.2
+EMP0267,Meera Das,Housekeeping,17000.0,CL015,2022-05-09,Active,99.2
+EMP0268,Aarav Malhotra,Operations,28500.0,CL021,2020-12-07,Active,80.5
+EMP0269,Riya Mehta,Security,20000.0,CL022,2020-09-19,Active,83.7
+EMP0270,Aanya Rao,Recruitment,25000.0,CL020,2019-07-18,Inactive,100.0
+EMP0271,Aarav Rao,Operations,22500.0,CL016,2020-01-14,Active,93.8
+EMP0272,Amit Patel,Admin,23000.0,CL003,2020-07-07,Active,99.3
+EMP0273,Karan Patel,Payroll,28500.0,CL015,2025-06-14,Active,84.4
+EMP0274,Aditya Khan,Recruitment,28000.0,CL009,2023-10-22,Active,85.9
+EMP0275,Priya Malhotra,Recruitment,30500.0,CL021,2022-08-14,Inactive,95.8
+EMP0276,Meera Rao,Housekeeping,14000.0,CL012,2023-11-18,Active,97.5
+EMP0277,Neha Singh,Payroll,24000.0,CL008,2022-12-02,Active,88.6
+EMP0278,Neha Malhotra,Housekeeping,14500.0,CL001,2023-03-03,Active,97.3
+EMP0279,Vivaan Singh,Operations,28500.0,CL011,2021-08-21,Active,93.1
+EMP0280,Neha Rao,Hr,18500.0,CL019,2020-10-19,On Leave,91.2
+EMP0281,Amit Malhotra,Operations,19000.0,CL011,2025-06-24,Inactive,86.1
+EMP0282,Anaya Singh,Security,21500.0,CL014,2019-11-06,Inactive,87.0
+EMP0283,Aditya Khan,Security,13500.0,CL021,2024-03-28,Inactive,87.7
+EMP0284,Anaya Sharma,Admin,25500.0,CL016,2023-08-22,Active,92.5
+EMP0285,Priya Das,Recruitment,24000.0,CL010,2020-08-30,Active,90.1
+EMP0286,Karan Sharma,Operations,20500.0,CL008,2021-03-21,Active,91.1
+EMP0287,Rohit Joshi,Security,15500.0,CL015,2022-08-13,Active,97.2
+EMP0288,Reyansh Joshi,Admin,22000.0,CL019,2021-07-11,Active,91.4
+EMP0289,Reyansh Sharma,Operations,23000.0,CL011,2024-06-27,Active,81.1
+EMP0290,Priya Kapoor,Security,19000.0,CL013,2023-05-02,Active,88.8
+EMP0291,Meera Khan,Payroll,22000.0,CL004,2021-09-07,On Leave,93.1
+EMP0292,Kavya Verma,Payroll,29500.0,CL019,2023-12-14,On Leave,90.3
+EMP0293,Amit Khan,Security,19000.0,CL016,2025-01-14,Active,89.1
+EMP0294,Rohit Das,Recruitment,28500.0,CL005,2025-06-26,Active,72.5
+EMP0295,Anaya Verma,Housekeeping,15500.0,CL020,2024-01-15,Active,90.2
+EMP0296,Priya Sharma,Operations,28000.0,CL005,2019-01-01,Active,81.5
+EMP0297,Rohit Joshi,Housekeeping,14000.0,CL025,2019-11-01,Inactive,84.2
+EMP0298,Reyansh Rao,Admin,22000.0,CL015,2023-09-09,Active,91.5
+EMP0299,Aanya Khan,Payroll,32500.0,CL017,2020-01-19,On Leave,90.5
+EMP0300,Arjun Rao,Housekeeping,13500.0,CL010,2024-08-14,On Leave,89.5
+EMP0301,Aditya Gupta,Hr,27500.0,CL006,2025-09-27,Inactive,91.5
+EMP0302,Reyansh Gupta,Operations,28500.0,CL009,2020-01-07,Active,86.8
+EMP0303,Reyansh Joshi,Operations,28000.0,CL016,2025-07-17,Inactive,96.7
+EMP0304,Riya Sharma,Recruitment,27500.0,CL001,2025-05-05,Active,94.7
+EMP0305,Aditya Verma,Hr,31500.0,CL021,2023-04-03,Active,94.6
+EMP0306,Meera Joshi,Security,16500.0,CL005,2019-08-23,Active,89.2
+EMP0307,Vivaan Khan,Hr,26500.0,CL005,2023-03-31,On Leave,81.3
+EMP0308,Neha Singh,Admin,25500.0,CL010,2021-05-07,On Leave,97.7
+EMP0309,Amit Khan,Housekeeping,14500.0,CL005,2020-10-13,Active,87.8
+EMP0310,Aanya Patel,Hr,30500.0,CL003,2021-05-31,Active,81.1
+EMP0311,Arjun Gupta,Operations,29500.0,CL020,2023-05-17,Active,94.8
+EMP0312,Neha Singh,Housekeeping,12000.0,CL002,2023-07-01,On Leave,91.6
+EMP0313,Vivaan Verma,Recruitment,25000.0,CL024,2020-10-23,On Leave,85.4
+EMP0314,Aanya Kapoor,Housekeeping,14500.0,CL024,2019-08-04,On Leave,88.2
+EMP0315,Aarav Malhotra,Hr,20000.0,CL004,2024-09-13,Inactive,86.1
+EMP0316,Reyansh Singh,Recruitment,19500.0,CL021,2023-05-11,Active,88.8
+EMP0317,Arjun Kapoor,Operations,23000.0,CL020,2023-04-30,Active,96.8
+EMP0318,Diya Rao,Admin,17000.0,CL024,2023-12-31,Active,95.2
+EMP0319,Kavya Joshi,Hr,29500.0,CL006,2024-10-27,Active,85.9
+EMP0320,Rohit Verma,Security,15000.0,CL004,2024-06-15,Active,81.7
+EMP0321,Isha Malhotra,Housekeeping,16000.0,CL004,2023-05-04,Inactive,94.5
+EMP0322,Vihaan Mehta,Operations,24500.0,CL014,2023-12-17,Active,91.5
+EMP0323,Kavya Sharma,Payroll,24000.0,CL011,2022-07-08,Inactive,94.9
+EMP0324,Karan Kapoor,Security,16000.0,CL017,2019-02-01,Inactive,95.1
+EMP0325,Aanya Kapoor,Security,17500.0,CL008,2025-07-20,On Leave,90.0
+EMP0326,Riya Rao,Security,18500.0,CL012,2023-01-26,Active,94.6
+EMP0327,Rohit Singh,Admin,26500.0,CL012,2022-02-17,On Leave,95.5
+EMP0328,Diya Patel,Payroll,26000.0,CL022,2019-03-05,On Leave,87.5
+EMP0329,Diya Joshi,Operations,21500.0,CL016,2021-03-13,Active,89.8
+EMP0330,Karan Mehta,Housekeeping,14000.0,CL020,2021-12-25,Active,100.0
+EMP0331,Isha Malhotra,Payroll,25500.0,CL005,2021-02-25,Inactive,90.9
+EMP0332,Aarav Khan,Security,17000.0,CL009,2022-12-21,Active,98.9
+EMP0333,Riya Verma,Housekeeping,14000.0,CL010,2021-04-12,Active,87.7
+EMP0334,Amit Sharma,Operations,29500.0,CL016,2021-03-25,Inactive,85.7
+EMP0335,Rahul Gupta,Security,17500.0,CL019,2025-10-16,Active,85.8
+EMP0336,Aanya Patel,Hr,36000.0,CL004,2024-12-09,Active,88.5
+EMP0337,Isha Das,Admin,14000.0,CL002,2019-12-06,Inactive,90.5
+EMP0338,Kavya Malhotra,Housekeeping,16500.0,CL010,2024-12-04,Inactive,100.0
+EMP0339,Kavya Verma,Operations,22500.0,CL022,2025-10-05,Active,89.6
+EMP0340,Reyansh Verma,Security,16000.0,CL002,2021-08-10,Active,90.2
+EMP0341,Aarav Joshi,Recruitment,24500.0,CL013,2023-11-20,Active,97.3
+EMP0342,Kavya Gupta,Security,17000.0,CL015,2022-04-19,Active,83.2
+EMP0343,Karan Patel,Operations,21000.0,CL006,2022-12-31,Active,100.0
+EMP0344,Aanya Das,Operations,30000.0,CL004,2024-04-15,Inactive,99.4
+EMP0345,Aditya Sharma,Recruitment,27000.0,CL025,2020-12-21,Active,97.5
+EMP0346,Amit Patel,Payroll,26750.0,CL004,2023-10-07,Active,86.1
+EMP0347,Vivaan Sharma,Security,19000.0,CL017,2020-09-09,On Leave,85.6
+EMP0348,Vivaan Malhotra,Operations,26000.0,CL024,2019-02-23,Active,92.8
+EMP0349,Diya Singh,Housekeeping,16000.0,CL009,2022-03-06,Active,86.2
+EMP0350,Reyansh Rao,Admin,21000.0,CL020,2020-10-26,On Leave,88.4
+EMP0351,Aanya Das,Housekeeping,16000.0,CL017,2020-10-19,Active,94.4
+EMP0352,Rohit Patel,Housekeeping,15000.0,CL011,2023-11-12,Active,91.3
+EMP0353,Aarav Rao,Operations,26000.0,CL003,2023-02-15,Active,93.3
+EMP0354,Vivaan Singh,Operations,22500.0,CL021,2020-03-07,Inactive,87.0
+EMP0355,Aditya Singh,Operations,23500.0,CL007,2019-02-08,Active,91.5
+EMP0356,Karan Mehta,Security,16000.0,CL025,2019-03-30,Inactive,89.0
+EMP0357,Rohit Patel,Operations,25500.0,CL006,2022-04-16,On Leave,89.9
+EMP0358,Neha Sharma,Recruitment,22500.0,CL019,2021-09-09,Active,100.0
+EMP0359,Anaya Mehta,Housekeeping,15000.0,CL017,2022-03-14,Active,89.2
+EMP0360,Arjun Patel,Security,18500.0,CL003,2019-03-15,Active,86.3
+EMP0361,Neha Verma,Security,16500.0,CL003,2021-08-17,Inactive,97.6
+EMP0362,Neha Verma,Housekeeping,14000.0,CL008,2019-12-06,Active,90.6
+EMP0363,Riya Kapoor,Admin,18000.0,CL002,2025-07-19,Inactive,90.5
+EMP0364,Amit Rao,Housekeeping,13000.0,CL019,2025-07-12,Active,98.1
+EMP0365,Kavya Joshi,Security,16000.0,CL025,2021-03-27,Inactive,88.6
+EMP0366,Reyansh Khan,Security,21000.0,CL025,2019-02-27,Active,91.5
+EMP0367,Meera Mehta,Security,18000.0,CL022,2021-02-25,Inactive,82.2
+EMP0368,Meera Singh,Security,17500.0,CL015,2020-04-26,Active,89.7
+EMP0369,Neha Singh,Security,21000.0,CL023,2020-11-04,Active,82.3
+EMP0370,Aditya Sharma,Admin,23500.0,CL015,2023-11-25,Active,92.9
+EMP0371,Vihaan Malhotra,Operations,23500.0,CL005,2024-11-05,Active,92.6
+EMP0372,Arjun Khan,Security,20000.0,CL006,2020-10-22,On Leave,100.0
+EMP0373,Isha Gupta,Recruitment,25000.0,CL022,2020-12-07,Active,96.1
+EMP0374,Rohit Singh,Payroll,34500.0,CL014,2022-12-13,Active,93.6
+EMP0375,Rohit Patel,Security,17000.0,CL024,2024-10-28,Inactive,82.8
+EMP0376,Diya Singh,Housekeeping,15500.0,CL013,2024-01-23,Active,98.9
+EMP0377,Neha Sharma,Housekeeping,18000.0,CL022,2019-07-08,Active,92.1
+EMP0378,Meera Gupta,Payroll,23500.0,CL014,2025-09-15,Active,85.9
+EMP0379,Simran Das,Security,17000.0,CL014,2023-08-14,Active,99.8
+EMP0380,Aditya Mehta,Hr,27500.0,CL020,2020-12-30,On Leave,91.9
+EMP0381,Vihaan Joshi,Housekeeping,17500.0,CL024,2025-09-05,Active,95.4
+EMP0382,Anaya Das,Security,19000.0,CL017,2020-01-15,On Leave,93.6
+EMP0383,Rahul Gupta,Recruitment,29000.0,CL025,2024-02-21,Active,90.0
+EMP0384,Anaya Khan,Security,15000.0,CL017,2023-09-01,Active,94.3
+EMP0385,Kavya Patel,Security,13000.0,CL007,2025-04-20,Inactive,87.1
+EMP0386,Simran Kapoor,Housekeeping,14000.0,CL010,2023-08-03,Active,95.7
+EMP0387,Meera Malhotra,Housekeeping,16000.0,CL007,2023-11-17,Active,88.0
+EMP0388,Karan Verma,Operations,22000.0,CL002,2020-06-08,Active,92.2
+EMP0389,Rahul Mehta,Hr,29500.0,CL009,2023-05-31,Active,89.2
+EMP0390,Aanya Malhotra,Payroll,16500.0,CL023,2021-12-22,Active,90.3
+EMP0391,Arjun Patel,Security,16500.0,CL013,2019-01-04,Inactive,90.8
+EMP0392,Aanya Das,Housekeeping,15500.0,CL018,2024-01-04,Active,90.2
+EMP0393,Anaya Mehta,Recruitment,23000.0,CL004,2022-02-23,On Leave,86.5
+EMP0394,Simran Sharma,Security,17000.0,CL008,2022-05-26,Active,83.1
+EMP0395,Aarav Verma,Security,17000.0,CL009,2024-05-16,Active,100.0
+EMP0396,Aanya Verma,Operations,21000.0,CL010,2021-12-11,Active,98.8
+EMP0397,Arjun Joshi,Operations,28500.0,CL020,2019-07-11,Active,84.2
+EMP0398,Isha Joshi,Housekeeping,16500.0,CL024,2025-06-28,Inactive,91.2
+EMP0399,Amit Kapoor,Housekeeping,14000.0,CL002,2024-07-06,Inactive,91.6
+EMP0400,Neha Verma,Admin,24000.0,CL017,2022-08-10,Active,74.6
+EMP0401,Vivaan Das,Housekeeping,18500.0,CL016,2025-10-24,Inactive,92.0
+EMP0402,Meera Das,Recruitment,21000.0,CL021,2025-09-11,Inactive,90.5
+EMP0403,Reyansh Kapoor,Security,17000.0,CL006,2021-03-05,Active,100.0
+EMP0404,Rohit Sharma,Security,18500.0,CL024,2020-06-26,Inactive,92.9
+EMP0405,Amit Verma,Security,20500.0,CL001,2022-09-21,On Leave,85.8
+EMP0406,Reyansh Patel,Hr,31500.0,CL012,2021-07-03,Active,89.5
+EMP0407,Meera Sharma,Payroll,30500.0,CL025,2023-03-05,Active,95.9
+EMP0408,Riya Khan,Security,20000.0,CL001,2024-02-02,On Leave,88.4
+EMP0409,Rahul Joshi,Security,20500.0,CL017,2021-08-18,On Leave,88.2
+EMP0410,Arjun Gupta,Hr,26500.0,CL006,2024-03-23,Active,100.0
+EMP0411,Riya Patel,Hr,29500.0,CL021,2025-02-02,On Leave,88.9
+EMP0412,Isha Patel,Recruitment,24000.0,CL015,2025-06-08,On Leave,93.5
+EMP0413,Rohit Singh,Hr,31000.0,CL024,2019-09-18,Active,90.7
+EMP0414,Meera Malhotra,Hr,31500.0,CL021,2022-01-07,Active,97.2
+EMP0415,Priya Kapoor,Hr,29000.0,CL018,2024-07-21,On Leave,96.8
+EMP0416,Anaya Rao,Hr,29500.0,CL007,2019-09-25,Inactive,85.5
+EMP0417,Simran Das,Payroll,27000.0,CL023,2025-07-30,Inactive,84.9
+EMP0418,Vivaan Malhotra,Recruitment,22500.0,CL012,2024-02-07,Active,90.6
+EMP0419,Riya Mehta,Security,18000.0,CL004,2021-07-26,Inactive,96.3
+EMP0420,Rahul Mehta,Security,20000.0,CL009,2019-02-19,On Leave,86.4
+EMP0421,Aanya Joshi,Operations,23000.0,CL018,2019-09-14,Active,92.0
+EMP0422,Vihaan Singh,Payroll,23000.0,CL018,2019-06-23,Active,98.2
+EMP0423,Aarav Sharma,Payroll,27500.0,CL001,2021-12-08,Active,100.0
+EMP0424,Simran Rao,Housekeeping,15500.0,CL021,2025-10-11,Active,87.7
+EMP0425,Aditya Patel,Security,18500.0,CL018,2023-02-09,Active,84.2
+EMP0426,Neha Sharma,Admin,19500.0,CL010,2022-03-04,Active,91.5
+EMP0427,Priya Rao,Housekeeping,15500.0,CL017,2021-09-22,Active,96.0
+EMP0428,Kavya Sharma,Security,15500.0,CL008,2021-11-10,Active,94.2
+EMP0429,Anaya Khan,Operations,27000.0,CL008,2024-02-08,Inactive,99.5
+EMP0430,Priya Gupta,Recruitment,27000.0,CL007,2023-07-15,Active,94.3
+EMP0431,Amit Das,Housekeeping,14500.0,CL017,2023-11-18,On Leave,86.1
+EMP0432,Riya Patel,Admin,25000.0,CL025,2023-10-24,Active,86.9
+EMP0433,Diya Mehta,Payroll,27500.0,CL018,2021-04-25,Active,87.4
+EMP0434,Isha Patel,Housekeeping,13000.0,CL021,2024-10-11,Active,88.1
+EMP0435,Aanya Verma,Housekeeping,12000.0,CL008,2022-03-21,On Leave,92.4
+EMP0436,Rahul Rao,Payroll,29000.0,CL024,2023-05-20,Active,95.2
+EMP0437,Amit Singh,Recruitment,22500.0,CL023,2022-10-24,Active,86.5
+EMP0438,Vivaan Das,Security,17500.0,CL021,2025-06-29,On Leave,86.1
+EMP0439,Isha Khan,Admin,25000.0,CL017,2023-12-18,Active,95.8
+EMP0440,Anaya Kapoor,Security,15000.0,CL004,2024-06-12,Active,93.0
+EMP0441,Neha Rao,Recruitment,26500.0,CL017,2025-08-05,Active,98.1
+EMP0442,Neha Das,Housekeeping,16000.0,CL010,2019-05-04,Active,97.4
+EMP0443,Priya Gupta,Admin,20500.0,CL006,2025-09-12,On Leave,97.8
+EMP0444,Simran Das,Housekeeping,15000.0,CL023,2020-09-05,Active,81.7
+EMP0445,Aarav Khan,Hr,34500.0,CL006,2022-05-26,Active,80.0
+EMP0446,Simran Rao,Admin,20500.0,CL019,2023-07-26,Active,96.1
+EMP0447,Riya Sharma,Operations,25500.0,CL011,2022-12-15,Active,100.0
+EMP0448,Anaya Sharma,Security,16500.0,CL006,2024-02-23,Active,100.0
+EMP0449,Vivaan Mehta,Security,17500.0,CL005,2022-04-01,Active,92.9
+EMP0450,Rahul Kapoor,Housekeeping,15500.0,CL005,2025-10-11,On Leave,89.2
+EMP0451,Priya Das,Security,15500.0,CL015,2025-10-10,Active,90.7
+EMP0452,Anaya Kapoor,Admin,25000.0,CL010,2023-05-30,Active,93.1
+EMP0453,Amit Kapoor,Housekeeping,16500.0,CL011,2024-04-14,Active,95.9
+EMP0454,Isha Sharma,Payroll,25500.0,CL025,2024-11-10,Inactive,86.7
+EMP0455,Rohit Das,Operations,29500.0,CL009,2020-06-03,Active,100.0
+EMP0456,Anaya Das,Security,17000.0,CL009,2019-09-01,On Leave,99.9
+EMP0457,Vihaan Singh,Housekeeping,13000.0,CL007,2021-07-10,Active,87.5
+EMP0458,Kavya Mehta,Security,20000.0,CL003,2023-07-28,Active,92.6
+EMP0459,Vihaan Khan,Payroll,30000.0,CL004,2019-03-14,Inactive,95.5
+EMP0460,Diya Kapoor,Housekeeping,18500.0,CL024,2019-03-14,Inactive,96.1
+EMP0461,Karan Malhotra,Security,16500.0,CL019,2023-04-23,On Leave,91.5
+EMP0462,Diya Rao,Housekeeping,13500.0,CL005,2024-02-20,Active,91.2
+EMP0463,Rohit Das,Security,16500.0,CL002,2022-12-16,Inactive,88.8
+EMP0464,Vihaan Malhotra,Security,17000.0,CL022,2023-03-25,Active,94.0
+EMP0465,Priya Singh,Housekeeping,18500.0,CL004,2023-09-11,Active,89.3
+EMP0466,Kavya Das,Operations,28000.0,CL007,2021-06-02,On Leave,83.7
+EMP0467,Aarav Sharma,Security,21000.0,CL021,2024-09-23,Active,100.0
+EMP0468,Vihaan Joshi,Housekeeping,14500.0,CL009,2025-01-03,Active,90.4
+EMP0469,Arjun Gupta,Housekeeping,15000.0,CL008,2019-04-28,Active,90.0
+EMP0470,Isha Gupta,Security,20000.0,CL024,2025-09-28,Inactive,92.2
+EMP0471,Aarav Das,Housekeeping,15500.0,CL021,2019-03-21,Inactive,100.0
+EMP0472,Kavya Sharma,Security,18000.0,CL016,2021-12-05,Active,89.7
+EMP0473,Anaya Gupta,Hr,33000.0,CL006,2019-07-14,On Leave,93.8
+EMP0474,Reyansh Kapoor,Recruitment,20500.0,CL011,2022-07-06,On Leave,90.3
+EMP0475,Rahul Rao,Operations,27000.0,CL012,2019-08-13,Inactive,93.4
+EMP0476,Karan Rao,Operations,28500.0,CL007,2020-12-09,Active,100.0
+EMP0477,Simran Gupta,Security,21500.0,CL010,2022-10-16,Active,96.9
+EMP0478,Simran Singh,Housekeeping,15500.0,CL015,2019-02-02,Inactive,85.6
+EMP0479,Amit Rao,Security,18500.0,CL010,2020-04-01,Active,91.0
+EMP0480,Simran Kapoor,Security,15500.0,CL013,2025-01-16,Active,92.6
+EMP0481,Riya Khan,Security,21000.0,CL009,2023-11-27,Active,82.3
+EMP0482,Vivaan Verma,Security,21500.0,CL016,2024-07-12,On Leave,96.1
+EMP0483,Karan Mehta,Admin,23000.0,CL001,2022-04-27,Active,87.2
+EMP0484,Reyansh Patel,Security,17000.0,CL016,2025-08-19,Active,89.4
+EMP0485,Vihaan Sharma,Housekeeping,12000.0,CL017,2022-10-17,Active,84.7
+EMP0486,Vihaan Patel,Security,19500.0,CL014,2021-08-28,Active,95.5
+EMP0487,Amit Gupta,Security,20500.0,CL009,2021-09-27,Inactive,91.6
+EMP0488,Aarav Gupta,Admin,22500.0,CL009,2019-05-20,Active,100.0
+EMP0489,Vivaan Patel,Operations,23000.0,CL020,2019-02-04,Active,99.0
+EMP0490,Arjun Joshi,Recruitment,21000.0,CL015,2025-09-30,Active,99.7
+EMP0491,Rahul Singh,Security,20500.0,CL024,2021-08-28,Active,92.2
+EMP0492,Aanya Kapoor,Recruitment,24500.0,CL019,2020-01-14,Active,82.7
+EMP0493,Rahul Gupta,Recruitment,24000.0,CL004,2020-11-29,Active,79.2
+EMP0494,Vivaan Malhotra,Housekeeping,15500.0,CL007,2023-08-20,Active,90.9
+EMP0495,Rahul Patel,Housekeeping,15500.0,CL002,2023-05-31,Inactive,91.6
+EMP0496,Isha Singh,Admin,19500.0,CL016,2024-08-13,On Leave,94.4
+EMP0497,Diya Kapoor,Operations,24500.0,CL005,2021-03-02,Active,88.8
+EMP0498,Riya Patel,Housekeeping,14500.0,CL021,2019-12-29,On Leave,97.2
+EMP0499,Aanya Mehta,Hr,29500.0,CL020,2023-06-01,Inactive,100.0
+EMP0500,Rahul Kapoor,Hr,28000.0,CL020,2021-11-10,Inactive,84.8

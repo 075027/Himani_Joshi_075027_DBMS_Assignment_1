@@ -1,4 +1,6 @@
-ASSIGNMENT 1 — MANPOWER SERVICES (SYNTHETIC DATA)
+ASSIGNMENT 1 — MANPOWER SERVICES
+Name - Himani Joshi
+roll no - 075027
 
 All employee/client/attendance records are synthetic and generated for academic demonstration. No real personal data is used.
 Generation seed: 20261216
